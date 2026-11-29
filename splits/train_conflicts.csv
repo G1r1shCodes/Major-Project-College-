@@ -1,0 +1,81 @@
+stem,split,label,partner,partner_split,partner_label,cos,inliers,mirrored
+apple_black_rot_156,train,apple black rot,tomato_early_blight_165,train,tomato early blight,0.8401,79,False
+apple_mosaic_virus_63,train,apple mosaic virus,bean_mosaic_virus_155,train,bean mosaic virus,0.887,208,False
+apple_scab_google_0208,train,apple scab,peach_scab_Google_0148,train,peach scab,0.8663,130,False
+banana_anthracnose_Bing_0008,train,banana anthracnose,banana_cigar_end_rot_Bing_0048,train,banana cigar end rot,0.8792,280,False
+banana_black_leaf_streak_Baidu_0035,train,banana black leaf streak,banana_bunchy_top_Baidu_0028,train,banana bunchy top,0.8635,313,False
+banana_black_leaf_streak_Baidu_0059,train,banana black leaf streak,banana_panama_disease_31,train,banana panama disease,0.8261,162,False
+banana_bunchy_top_Baidu_0028,train,banana bunchy top,banana_black_leaf_streak_Baidu_0035,train,banana black leaf streak,0.8635,313,False
+banana_cigar_end_rot_Bing_0048,train,banana cigar end rot,banana_anthracnose_Bing_0008,train,banana anthracnose,0.8792,280,False
+banana_panama_disease_31,train,banana panama disease,banana_black_leaf_streak_Baidu_0059,train,banana black leaf streak,0.8261,162,False
+bean_mosaic_virus_155,train,bean mosaic virus,apple_mosaic_virus_63,train,apple mosaic virus,0.887,208,False
+bean_mosaic_virus_159,train,bean mosaic virus,soybean_mosaic_Baidu_0090,train,soybean mosaic,0.8228,574,False
+bean_rust_12,train,bean rust,soybean_rust_Baidu_0014,train,soybean rust,0.9268,829,False
+bean_rust_14,val,bean rust,soybean_rust_Baidu_0027,train,soybean rust,0.9152,699,False
+bean_rust_45,train,bean rust,soybean_rust_Baidu_0014,train,soybean rust,0.9197,428,False
+bean_rust_59,val,bean rust,soybean_rust_Baidu_0009,train,soybean rust,0.9457,186,False
+broccoli_alternaria_leaf_spot_Bing_0057,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0064,train,cabbage alternaria leaf spot,0.9953,1083,False
+broccoli_downy_mildew_google_0269,train,broccoli downy mildew,cabbage_downy_mildew_Bing_0107,train,cabbage downy mildew,0.7447,213,False
+cabbage_alternaria_leaf_spot_google_0051,val,cabbage alternaria leaf spot,cherry_leaf_spot_google_0236,train,cherry leaf spot,0.9657,80,False
+cabbage_alternaria_leaf_spot_google_0064,train,cabbage alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0057,train,broccoli alternaria leaf spot,0.9953,1083,False
+cabbage_downy_mildew_Bing_0107,train,cabbage downy mildew,broccoli_downy_mildew_google_0269,train,broccoli downy mildew,0.7447,213,False
+cherry_leaf_spot_google_0236,train,cherry leaf spot,cabbage_alternaria_leaf_spot_google_0051,val,cabbage alternaria leaf spot,0.9657,80,False
+cucumber_bacterial_wilt_google_0015,train,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0077,train,zucchini bacterial wilt,0.9549,1006,False
+cucumber_powdery_mildew_140,train,cucumber powdery mildew,squash_powdery_mildew_101,train,squash powdery mildew,0.9289,734,False
+cucumber_powdery_mildew_2,train,cucumber powdery mildew,squash_powdery_mildew_101,train,squash powdery mildew,0.9576,690,False
+cucumber_powdery_mildew_google_0038,train,cucumber powdery mildew,squash_powdery_mildew_google_0013,train,squash powdery mildew,0.9995,984,False
+cucumber_powdery_mildew_google_0111,val,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0193,train,zucchini powdery mildew,0.9529,716,False
+ginger_sheath_blight_68,train,ginger sheath blight,rice_sheath_blight_10,train,rice sheath blight,0.8813,390,False
+ginger_sheath_blight_77,train,ginger sheath blight,wheat_powdery_mildew_Baidu_0282,train,wheat powdery mildew,0.8556,447,False
+ginger_sheath_blight_79,val,ginger sheath blight,rice_sheath_blight_44,train,rice sheath blight,0.9334,730,False
+grape_downy_mildew_google_0012,train,grape downy mildew,zucchini_downy_mildew_Google_0019,train,zucchini downy mildew,0.9327,334,False
+grape_downy_mildew_google_0161,train,grape downy mildew,squash_powdery_mildew_google_0193,val,squash powdery mildew,0.9682,467,False
+peach_scab_Google_0148,train,peach scab,apple_scab_google_0208,train,apple scab,0.8663,130,False
+potato_early_blight_google_0126,train,potato early blight,tomato_early_blight_google_0081,train,tomato early blight,0.9267,278,False
+potato_early_blight_google_0366,train,potato early blight,tomato_early_blight_google_0406,val,tomato early blight,0.7478,102,False
+rice_sheath_blight_10,train,rice sheath blight,ginger_sheath_blight_68,train,ginger sheath blight,0.8813,390,False
+rice_sheath_blight_44,train,rice sheath blight,ginger_sheath_blight_79,val,ginger sheath blight,0.9334,730,False
+soybean_bacterial_blight_Bing_0006,train,soybean bacterial blight,tomato_bacterial_leaf_spot_google_0188,val,tomato bacterial leaf spot,0.9451,606,False
+soybean_bacterial_blight_Bing_0088,train,soybean bacterial blight,tomato_bacterial_leaf_spot_google_0188,val,tomato bacterial leaf spot,0.9441,698,False
+soybean_mosaic_Baidu_0006,train,soybean mosaic,bean_mosaic_virus_159,train,bean mosaic virus,0.916,522,False
+soybean_mosaic_Baidu_0090,train,soybean mosaic,bean_mosaic_virus_159,train,bean mosaic virus,0.8228,574,False
+soybean_mosaic_Baidu_0149,val,soybean mosaic,tomato_mosaic_virus_3,val,tomato mosaic virus,0.9215,493,False
+soybean_rust_Baidu_0009,train,soybean rust,bean_rust_59,val,bean rust,0.9457,186,False
+soybean_rust_Baidu_0014,train,soybean rust,bean_rust_12,train,bean rust,0.9268,829,False
+soybean_rust_Baidu_0027,train,soybean rust,bean_rust_14,val,bean rust,0.9152,699,False
+squash_powdery_mildew_101,train,squash powdery mildew,cucumber_powdery_mildew_140,train,cucumber powdery mildew,0.9289,734,False
+squash_powdery_mildew_google_0005,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0283,train,zucchini powdery mildew,0.9487,641,False
+squash_powdery_mildew_google_0013,train,squash powdery mildew,cucumber_powdery_mildew_google_0038,train,cucumber powdery mildew,0.9995,984,False
+squash_powdery_mildew_google_0018,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0148,train,zucchini powdery mildew,0.9448,739,False
+squash_powdery_mildew_google_0019,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0193,train,zucchini powdery mildew,0.9051,690,False
+squash_powdery_mildew_google_0132,train,squash powdery mildew,zucchini_powdery_mildew_Google_0114,train,zucchini powdery mildew,0.9775,898,False
+squash_powdery_mildew_google_0193,val,squash powdery mildew,grape_downy_mildew_google_0161,train,grape downy mildew,0.9682,467,False
+tomato_bacterial_leaf_spot_google_0040,train,tomato bacterial leaf spot,tomato_septoria_leaf_spot_google_0175,val,tomato septoria leaf spot,0.8226,504,True
+tomato_bacterial_leaf_spot_google_0188,val,tomato bacterial leaf spot,soybean_bacterial_blight_Bing_0088,train,soybean bacterial blight,0.9441,698,False
+tomato_early_blight_130,train,tomato early blight,tomato_septoria_leaf_spot_205,train,tomato septoria leaf spot,0.9301,338,False
+tomato_early_blight_165,train,tomato early blight,apple_black_rot_156,train,apple black rot,0.8401,79,False
+tomato_early_blight_google_0081,train,tomato early blight,potato_early_blight_google_0126,train,potato early blight,0.9267,278,False
+tomato_early_blight_google_0406,val,tomato early blight,potato_early_blight_google_0366,train,potato early blight,0.7478,102,False
+tomato_mosaic_virus_117,train,tomato mosaic virus,tomato_yellow_leaf_curl_virus_151,val,tomato yellow leaf curl virus,0.7321,203,False
+tomato_mosaic_virus_28,train,tomato mosaic virus,soybean_mosaic_Baidu_0149,val,soybean mosaic,0.8876,365,False
+tomato_mosaic_virus_3,val,tomato mosaic virus,soybean_mosaic_Baidu_0149,val,soybean mosaic,0.9215,493,False
+tomato_septoria_leaf_spot_205,train,tomato septoria leaf spot,tomato_early_blight_130,train,tomato early blight,0.9301,338,False
+tomato_septoria_leaf_spot_77,train,tomato septoria leaf spot,tomato_bacterial_leaf_spot_google_0040,train,tomato bacterial leaf spot,0.8196,467,True
+tomato_septoria_leaf_spot_google_0175,val,tomato septoria leaf spot,tomato_bacterial_leaf_spot_google_0040,train,tomato bacterial leaf spot,0.8226,504,True
+tomato_yellow_leaf_curl_virus_151,val,tomato yellow leaf curl virus,tomato_mosaic_virus_117,train,tomato mosaic virus,0.7321,203,False
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0014,train,wheat bacterial leaf streak (black chaff),wheat_septoria_blotch_Google_0382,train,wheat septoria blotch,0.8421,490,False
+wheat_leaf_rust_Bing_0025,val,wheat leaf rust,wheat_stripe_rust_Google_0215,train,wheat stripe rust,0.8597,518,False
+wheat_powdery_mildew_Baidu_0282,train,wheat powdery mildew,ginger_sheath_blight_77,train,ginger sheath blight,0.8556,447,False
+wheat_septoria_blotch_Baidu_0092,train,wheat septoria blotch,wheat_stripe_rust_Baidu_0375,train,wheat stripe rust,0.973,803,False
+wheat_septoria_blotch_Google_0382,train,wheat septoria blotch,wheat_bacterial_leaf_streak_(black_chaff)_Bing_0014,train,wheat bacterial leaf streak (black chaff),0.8421,490,False
+wheat_stripe_rust_Baidu_0375,train,wheat stripe rust,wheat_septoria_blotch_Baidu_0092,train,wheat septoria blotch,0.973,803,False
+wheat_stripe_rust_Google_0215,train,wheat stripe rust,wheat_leaf_rust_Bing_0025,val,wheat leaf rust,0.8597,518,False
+zucchini_bacterial_wilt_Bing_0077,train,zucchini bacterial wilt,cucumber_bacterial_wilt_google_0015,train,cucumber bacterial wilt,0.9549,1006,False
+zucchini_downy_mildew_Google_0019,train,zucchini downy mildew,grape_downy_mildew_google_0012,train,grape downy mildew,0.9327,334,False
+zucchini_powdery_mildew_Bing_0074,val,zucchini powdery mildew,squash_powdery_mildew_google_0019,train,squash powdery mildew,0.8437,255,False
+zucchini_powdery_mildew_Bing_0148,train,zucchini powdery mildew,squash_powdery_mildew_google_0018,train,squash powdery mildew,0.9448,739,False
+zucchini_powdery_mildew_Bing_0193,train,zucchini powdery mildew,cucumber_powdery_mildew_google_0111,val,cucumber powdery mildew,0.9529,716,False
+zucchini_powdery_mildew_Bing_0283,train,zucchini powdery mildew,squash_powdery_mildew_google_0005,train,squash powdery mildew,0.9487,641,False
+zucchini_powdery_mildew_Bing_0324,train,zucchini powdery mildew,squash_powdery_mildew_google_0005,train,squash powdery mildew,0.9487,641,False
+zucchini_powdery_mildew_Google_0090,train,zucchini powdery mildew,squash_powdery_mildew_google_0132,train,squash powdery mildew,0.9775,898,False
+zucchini_powdery_mildew_Google_0114,train,zucchini powdery mildew,squash_powdery_mildew_google_0132,train,squash powdery mildew,0.9775,898,False

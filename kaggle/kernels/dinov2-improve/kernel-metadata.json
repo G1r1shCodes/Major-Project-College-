@@ -1,0 +1,14 @@
+{
+  "id": "girishcodes/plantseg-dinov2-improve",
+  "title": "plantseg-dinov2-improve",
+  "code_file": "run_dinov2_improve.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["girishcodes/plantseg", "girishcodes/plantseg-lesion-scripts"],
+  "competition_sources": [],
+  "kernel_sources": ["girishcodes/plantseg-segmaps-zip"]
+}

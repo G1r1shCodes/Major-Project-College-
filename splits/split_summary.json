@@ -1,0 +1,48 @@
+{
+  "params": {
+    "hamming": 6,
+    "corr": 0.9
+  },
+  "images": 7774,
+  "confirmed_pairs": 845,
+  "pairs_crossing_official_splits": 409,
+  "pairs_with_different_labels": 246,
+  "duplicate_groups": 629,
+  "official_counts": {
+    "train": 5367,
+    "val": 846,
+    "test": 1561
+  },
+  "new_counts": {
+    "excluded": 257,
+    "train": 5255,
+    "val": 701,
+    "test": 1561
+  },
+  "reasons": {
+    "near-duplicate of a test image": 257,
+    "near-duplicate of a train image (moved val->train)": 103
+  },
+  "label_conflict_images_by_split": {
+    "excluded": 84,
+    "train": 222,
+    "val": 4,
+    "test": 96
+  },
+  "classes_with_few_train": {
+    "broccoli ring spot": 6,
+    "celery anthracnose": 7,
+    "coffee black rot": 2,
+    "peach anthracnose": 6,
+    "peach rust": 4,
+    "plum bacterial spot": 6,
+    "raspberry leaf spot": 8
+  },
+  "classes_missing_from_val": [
+    "carrot cercospora leaf blight",
+    "eggplant phytophthora blight",
+    "peach rust",
+    "tobacco frogeye leaf spot"
+  ],
+  "unreadable_images": []
+}

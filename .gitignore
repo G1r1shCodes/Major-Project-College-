@@ -1,0 +1,21 @@
+# data (download PlantSeg separately) and large artefacts
+plantseg/
+data/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+test_logits.npy
+cache/
+runs_local/
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# never commit credentials
+.kaggle/
+kaggle.json
+access_token*
+*.env

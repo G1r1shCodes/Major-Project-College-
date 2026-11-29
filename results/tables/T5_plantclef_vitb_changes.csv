@@ -1,0 +1,8 @@
+Arm,Runs,Val macro-F1,Test acc,Test acc SD,Test macro-F1,Test macro-F1 SD,Copy-free acc,Copy-free acc SD,Copy-free macro-F1,Copy-free macro-F1 SD,Top-5,Top-5 SD
+Base recipe (3 seeds),3,80.3560,86.3820,0.3364,83.7428,0.4080,84.6809,0.5315,81.8392,0.6292,98.2444,0.0822
+"Base recipe, seed 0",1,79.6983,86.2633,,83.5264,,84.5106,,81.5369,,98.1495,
+"+ lesion loss (LSC, seed 0)",1,78.4312,85.5516,,82.7838,,84.0851,,81.4176,,98.1495,
++ label smoothing 0.1 (seed 0),1,79.4611,85.6228,,82.8234,,84.0851,,80.9144,,97.4377,
+"+ layer-wise LR decay 0.85, backbone x0.3 (seed 0)",1,79.4401,86.3345,,82.8600,,84.5957,,81.0008,,98.2206,
++ lesion-centred training crops p 0.5 (seed 0),1,79.4317,85.9786,,82.7351,,84.3404,,80.8139,,98.5053,
+head LR 1e-4 instead of 2e-4 (seed 0),1,78.2368,85.7651,,82.4412,,84.0000,,80.3334,,98.6477,

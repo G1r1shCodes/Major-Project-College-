@@ -1,0 +1,14 @@
+{
+  "id": "girishcodes/plantseg-final-dinov2",
+  "title": "plantseg-final-dinov2",
+  "code_file": "run_final_dinov2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["girishcodes/plantseg", "girishcodes/plantseg-lesion-scripts"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

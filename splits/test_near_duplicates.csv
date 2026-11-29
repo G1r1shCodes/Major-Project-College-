@@ -1,0 +1,356 @@
+test,test_label,other,other_split,other_label,same_label,cos,inliers,mirrored
+apple_black_rot_143,apple black rot,apple_black_rot_15,train,apple black rot,True,0.8551770448684692,63,False
+banana_anthracnose_Baidu_0008,banana anthracnose,banana_anthracnose_Baidu_0050,train,banana anthracnose,True,0.8351887464523315,327,False
+banana_black_leaf_streak_Baidu_0006,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (8),train,banana black leaf streak,True,0.9608422517776488,643,False
+banana_black_leaf_streak_banana black sigatoka (91),banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (88),train,banana black leaf streak,True,0.9164656400680542,540,False
+banana_bunchy_top_Baidu_0019,banana bunchy top,banana_bunchy_top_Google_0224,train,banana bunchy top,True,0.9708935022354126,560,False
+banana_bunchy_top_Google_0096,banana bunchy top,banana_bunchy_top_Google_0027,train,banana bunchy top,True,0.9361749291419984,454,False
+banana_cigar_end_rot_Bing_0007,banana cigar end rot,banana_cigar_end_rot_Bing_0048,train,banana cigar end rot,True,0.845389723777771,233,False
+banana_cigar_end_rot_Bing_0007,banana cigar end rot,banana_anthracnose_Bing_0008,train,banana anthracnose,False,0.7993496060371399,203,False
+banana_cigar_end_rot_Bing_0072,banana cigar end rot,banana_cigar_end_rot_Bing_0008,train,banana cigar end rot,True,0.9534134864807128,165,False
+banana_cordana_leaf_spot_Baidu_0114,banana cordana leaf spot,banana_cordana_leaf_spot_Bing_0000,train,banana cordana leaf spot,True,0.7662166953086853,221,False
+banana_cordana_leaf_spot_Baidu_0114,banana cordana leaf spot,banana_cordana_leaf_spot_Google_0117,train,banana cordana leaf spot,True,0.8372000455856323,112,False
+bean_halo_blight_google_0075,bean halo blight,bean_halo_blight_google_0027,train,bean halo blight,True,0.958112359046936,652,True
+bean_mosaic_virus_google_0016,bean mosaic virus,soybean_mosaic_Bing_0082,val,soybean mosaic,False,0.9489929676055908,856,False
+bean_rust_16,bean rust,bean_rust_30,train,bean rust,True,0.9113696217536926,485,False
+bean_rust_16,bean rust,bean_rust_171,train,bean rust,True,0.9342448711395264,473,False
+bean_rust_178,bean rust,soybean_rust_Baidu_0014,train,soybean rust,False,0.9723938703536988,643,False
+bean_rust_178,bean rust,bean_rust_12,train,bean rust,True,0.8845874667167664,492,False
+bean_rust_178,bean rust,bean_rust_45,train,bean rust,True,0.9410123229026794,334,False
+bell_pepper_bacterial_spot_Bing_0005,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0227,train,bell pepper bacterial spot,True,0.9611426591873168,793,False
+bell_pepper_bacterial_spot_Bing_0005,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0044,train,bell pepper bacterial spot,True,0.9624767899513244,647,False
+bell_pepper_blossom_end_rot_Bing_0002,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0089,val,bell pepper blossom end rot,True,0.9588859677314758,238,False
+blueberry_mummy_berry_Bing_0006,blueberry mummy berry,blueberry_mummy_berry_Google_0055,train,blueberry mummy berry,True,0.93635755777359,265,False
+blueberry_mummy_berry_Bing_0024,blueberry mummy berry,blueberry_mummy_berry_Bing_0131,train,blueberry mummy berry,True,0.8461675643920898,183,False
+blueberry_rust_6,blueberry rust,blueberry_rust_11,train,blueberry rust,True,0.9129748344421388,432,True
+blueberry_scorch_Bing_0031,blueberry scorch,blueberry_scorch_Bing_0051,val,blueberry scorch,True,0.797532856464386,357,False
+broccoli_downy_mildew_30,broccoli downy mildew,broccoli_downy_mildew_33,train,broccoli downy mildew,True,0.8937218189239502,147,False
+broccoli_downy_mildew_40,broccoli downy mildew,grape_downy_mildew_248,train,grape downy mildew,False,0.8511765003204346,342,False
+cabbage_alternaria_leaf_spot_google_0341,cabbage alternaria leaf spot,tobacco_brown_spot_Bing_0062,train,tobacco brown spot,False,0.8555082082748413,122,False
+cabbage_black_rot_Bing_0007,cabbage black rot,cabbage_black_rot_Bing_0089,train,cabbage black rot,True,0.8812395930290222,30,True
+cabbage_black_rot_Bing_0052,cabbage black rot,cabbage_black_rot_Bing_0213,val,cabbage black rot,True,0.9128032922744752,32,False
+cabbage_black_rot_Bing_0052,cabbage black rot,cabbage_black_rot_Bing_0057,val,cabbage black rot,True,0.9041711688041688,16,False
+cabbage_black_rot_Bing_0080,cabbage black rot,cabbage_black_rot_Bing_0057,val,cabbage black rot,True,0.8705438375473022,53,False
+cabbage_black_rot_Bing_0210,cabbage black rot,cabbage_black_rot_Bing_0213,val,cabbage black rot,True,0.9102089405059814,27,False
+cabbage_black_rot_Google_0262,cabbage black rot,cabbage_black_rot_Bing_0178,train,cabbage black rot,True,0.7974395751953125,73,True
+cabbage_black_rot_Google_0262,cabbage black rot,cabbage_black_rot_Google_0247,train,cabbage black rot,True,0.7974395751953125,73,True
+cabbage_downy_mildew_Bing_0035,cabbage downy mildew,cabbage_downy_mildew_Bing_0007,train,cabbage downy mildew,True,0.8825444579124451,32,False
+cabbage_downy_mildew_Bing_0046,cabbage downy mildew,cabbage_downy_mildew_Bing_0100,train,cabbage downy mildew,True,0.8933200240135193,24,False
+carrot_alternaria_leaf_blight_Bing_0071,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0023,train,carrot alternaria leaf blight,True,0.8933699131011963,30,False
+carrot_alternaria_leaf_blight_Bing_0071,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0090,train,carrot alternaria leaf blight,True,0.9145025610923768,29,False
+carrot_alternaria_leaf_blight_Bing_0071,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0050,train,carrot alternaria leaf blight,True,0.9462680816650392,27,False
+carrot_alternaria_leaf_blight_Bing_0071,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0070,train,carrot alternaria leaf blight,True,0.9010343551635742,26,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0070,train,carrot alternaria leaf blight,True,0.9203602075576782,270,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0038,train,carrot alternaria leaf blight,True,0.9297034740447998,264,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0023,train,carrot alternaria leaf blight,True,0.921042799949646,239,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0108,train,carrot alternaria leaf blight,True,0.9090499877929688,26,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0082,train,carrot alternaria leaf blight,True,0.9171311259269714,25,False
+carrot_alternaria_leaf_blight_Bing_0075,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0010,train,carrot alternaria leaf blight,True,0.8568629026412964,22,False
+carrot_alternaria_leaf_blight_Bing_0091,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0087,val,carrot alternaria leaf blight,True,0.8524507880210876,34,False
+carrot_alternaria_leaf_blight_Google_0060,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Google_0026,train,carrot alternaria leaf blight,True,0.9386321306228638,52,False
+carrot_alternaria_leaf_blight_Google_0060,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0000,train,carrot alternaria leaf blight,True,0.9378585815429688,52,False
+cherry_leaf_spot_63,cherry leaf spot,cherry_leaf_spot_23,train,cherry leaf spot,True,0.7977619171142578,85,False
+citrus_canker_107,citrus canker,citrus_canker_158,train,citrus canker,True,0.9188592433929444,286,False
+citrus_canker_107,citrus canker,citrus_canker_367,train,citrus canker,True,0.937017560005188,282,False
+citrus_canker_107,citrus canker,citrus_canker_91,train,citrus canker,True,0.8971918821334839,272,False
+citrus_canker_107,citrus canker,citrus_canker_228,train,citrus canker,True,0.9228495359420776,220,False
+citrus_canker_147,citrus canker,citrus_canker_92,train,citrus canker,True,0.9340579509735109,356,False
+citrus_canker_149,citrus canker,citrus_canker_295,train,citrus canker,True,0.7397035956382751,282,False
+citrus_canker_149,citrus canker,citrus_canker_119,train,citrus canker,True,0.7518887519836426,252,False
+citrus_canker_162,citrus canker,citrus_canker_61,train,citrus canker,True,0.924817681312561,254,False
+citrus_canker_162,citrus canker,citrus_canker_392,train,citrus canker,True,0.8740646243095398,61,False
+citrus_canker_163,citrus canker,citrus_canker_408,val,citrus canker,True,0.9384583234786988,312,False
+citrus_canker_163,citrus canker,citrus_canker_288,train,citrus canker,True,0.9126553535461426,259,False
+citrus_canker_21,citrus canker,citrus_canker_192,train,citrus canker,True,0.9321167469024658,660,False
+citrus_canker_21,citrus canker,citrus_canker_283,train,citrus canker,True,0.9154713153839112,592,False
+citrus_canker_21,citrus canker,citrus_canker_186,val,citrus canker,True,0.8421769738197327,378,False
+citrus_canker_22,citrus canker,citrus_canker_188,train,citrus canker,True,0.8984860181808472,280,False
+citrus_canker_224,citrus canker,citrus_canker_178,train,citrus canker,True,0.9689369201660156,494,False
+citrus_canker_23,citrus canker,citrus_canker_178,train,citrus canker,True,0.9503045678138732,399,False
+citrus_canker_251,citrus canker,citrus_canker_386,train,citrus canker,True,0.972103238105774,291,False
+citrus_canker_255,citrus canker,citrus_canker_44,train,citrus canker,True,0.9616035223007202,920,False
+citrus_canker_255,citrus canker,citrus_canker_323,train,citrus canker,True,0.9664750099182128,815,False
+citrus_canker_255,citrus canker,citrus_canker_168,train,citrus canker,True,0.9556964635849,745,False
+citrus_canker_255,citrus canker,citrus_canker_409,train,citrus canker,True,0.9560086727142334,580,False
+citrus_canker_255,citrus canker,citrus_canker_403,train,citrus canker,True,0.9066559076309204,391,False
+citrus_canker_255,citrus canker,citrus_canker_139,train,citrus canker,True,0.9299774169921876,197,False
+citrus_canker_255,citrus canker,citrus_canker_345,train,citrus canker,True,0.8657522797584534,189,False
+citrus_canker_256,citrus canker,citrus_canker_google_0007,train,citrus canker,True,0.9370566606521606,330,False
+citrus_canker_264,citrus canker,citrus_canker_39,train,citrus canker,True,0.9170334339141846,244,False
+citrus_canker_27,citrus canker,citrus_canker_241,train,citrus canker,True,0.9495753645896912,250,False
+citrus_canker_27,citrus canker,citrus_canker_371,train,citrus canker,True,0.955146849155426,234,False
+citrus_canker_27,citrus canker,citrus_canker_412,train,citrus canker,True,0.9630410671234132,225,False
+citrus_canker_27,citrus canker,citrus_canker_254,train,citrus canker,True,0.9415658712387084,210,False
+citrus_canker_281,citrus canker,citrus_canker_178,train,citrus canker,True,0.9445693492889404,333,False
+citrus_canker_282,citrus canker,citrus_canker_408,val,citrus canker,True,0.873306155204773,193,True
+citrus_canker_282,citrus canker,citrus_canker_288,train,citrus canker,True,0.9107492566108704,169,True
+citrus_canker_340,citrus canker,citrus_canker_403,train,citrus canker,True,0.919013738632202,594,False
+citrus_canker_340,citrus canker,citrus_canker_345,train,citrus canker,True,0.9421046376228333,352,False
+citrus_canker_340,citrus canker,citrus_canker_323,train,citrus canker,True,0.8868981003761292,322,False
+citrus_canker_340,citrus canker,citrus_canker_44,train,citrus canker,True,0.895001232624054,287,False
+citrus_canker_340,citrus canker,citrus_canker_139,train,citrus canker,True,0.9132797718048096,225,False
+citrus_canker_340,citrus canker,citrus_canker_168,train,citrus canker,True,0.9064855575561525,183,False
+citrus_canker_340,citrus canker,citrus_canker_409,train,citrus canker,True,0.8947876691818237,146,False
+citrus_canker_36,citrus canker,citrus_canker_386,train,citrus canker,True,0.9063628911972046,205,False
+citrus_canker_363,citrus canker,citrus_canker_313,train,citrus canker,True,0.966854453086853,467,False
+citrus_canker_40,citrus canker,citrus_canker_1,train,citrus canker,True,0.9476754665374756,391,False
+citrus_canker_60,citrus canker,citrus_canker_288,train,citrus canker,True,0.9521875381469728,464,False
+citrus_canker_60,citrus canker,citrus_canker_408,val,citrus canker,True,0.8590884804725647,201,False
+citrus_greening_disease_google_0002,citrus greening disease,citrus_greening_disease_google_0100,train,citrus greening disease,True,0.9324905872344972,308,False
+coffee_berry_blotch_Bing_0010,coffee berry blotch,coffee_berry_blotch_Bing_0004,train,coffee berry blotch,True,0.8053630590438843,71,False
+coffee_berry_blotch_Bing_0010,coffee berry blotch,coffee_berry_blotch_Bing_0064,train,coffee berry blotch,True,0.8024201989173889,71,False
+coffee_berry_blotch_Bing_0058,coffee berry blotch,coffee_berry_blotch_Bing_0190,train,coffee berry blotch,True,0.9561678171157836,844,False
+coffee_leaf_rust_171,coffee leaf rust,coffee_leaf_rust_google_0035,val,coffee leaf rust,True,0.8827435374259949,76,False
+coffee_leaf_rust_4,coffee leaf rust,coffee_leaf_rust_google_0038,train,coffee leaf rust,True,0.9372717142105104,475,False
+coffee_leaf_rust_4,coffee leaf rust,coffee_leaf_rust_google_0331,train,coffee leaf rust,True,0.8024011850357056,172,False
+coffee_leaf_rust_google_0077,coffee leaf rust,coffee_leaf_rust_google_0071,train,coffee leaf rust,True,0.8657739162445068,38,False
+corn_gray_leaf_spot_google_0020,corn gray leaf spot,corn_gray_leaf_spot_google_0006,train,corn gray leaf spot,True,0.9466595649719238,272,True
+corn_gray_leaf_spot_google_0035,corn gray leaf spot,corn_gray_leaf_spot_google_0076,train,corn gray leaf spot,True,0.8603546619415283,325,False
+corn_gray_leaf_spot_google_0089,corn gray leaf spot,corn_northern_leaf_blight_google_0098,val,corn northern leaf blight,False,0.8690363168716431,57,False
+corn_northern_leaf_blight_14,corn northern leaf blight,corn_gray_leaf_spot_google_0157,train,corn gray leaf spot,False,0.8902451992034912,16,True
+corn_northern_leaf_blight_62,corn northern leaf blight,corn_northern_leaf_blight_47,train,corn northern leaf blight,True,0.8082401752471924,72,False
+corn_northern_leaf_blight_google_0064,corn northern leaf blight,corn_northern_leaf_blight_google_0094,train,corn northern leaf blight,True,0.9040701389312744,116,False
+corn_rust_google_0071,corn rust,corn_rust_google_0031,train,corn rust,True,0.8509427905082703,78,True
+corn_rust_google_0097,corn rust,corn_rust_google_0148,train,corn rust,True,0.9125573635101318,312,False
+corn_smut_224,corn smut,corn_smut_google_0336,train,corn smut,True,0.9450520277023317,257,True
+corn_smut_224,corn smut,corn_smut_google_0048,train,corn smut,True,0.9487286806106568,249,False
+corn_smut_224,corn smut,corn_smut_156,train,corn smut,True,0.8249782919883728,202,False
+corn_smut_google_0001,corn smut,corn_smut_google_0052,train,corn smut,True,0.7908048629760742,58,False
+corn_smut_google_0002,corn smut,corn_smut_google_0057,train,corn smut,True,0.8677635192871094,787,False
+corn_smut_google_0002,corn smut,corn_smut_google_0005,train,corn smut,True,0.9040977358818054,350,False
+corn_smut_google_0081,corn smut,corn_smut_google_0028,train,corn smut,True,0.9149512052536012,731,False
+corn_smut_google_0118,corn smut,corn_smut_google_0308,train,corn smut,True,0.888617753982544,184,False
+corn_smut_google_0124,corn smut,corn_smut_159,train,corn smut,True,0.8974794149398804,68,False
+cucumber_angular_leaf_spot_1,cucumber angular leaf spot,cucumber_angular_leaf_spot_5,val,cucumber angular leaf spot,True,0.8527995347976685,93,False
+cucumber_angular_leaf_spot_141,cucumber angular leaf spot,cucumber_angular_leaf_spot_112,train,cucumber angular leaf spot,True,0.9421340227127076,547,False
+cucumber_angular_leaf_spot_154,cucumber angular leaf spot,cucumber_angular_leaf_spot_43,train,cucumber angular leaf spot,True,0.9355393648147584,480,False
+cucumber_angular_leaf_spot_154,cucumber angular leaf spot,cucumber_angular_leaf_spot_191,train,cucumber angular leaf spot,True,0.9219770431518556,289,False
+cucumber_angular_leaf_spot_217,cucumber angular leaf spot,cucumber_angular_leaf_spot_210,train,cucumber angular leaf spot,True,0.9548860192298888,483,False
+cucumber_angular_leaf_spot_217,cucumber angular leaf spot,cucumber_angular_leaf_spot_188,train,cucumber angular leaf spot,True,0.9541443586349488,446,False
+cucumber_angular_leaf_spot_217,cucumber angular leaf spot,cucumber_angular_leaf_spot_19,train,cucumber angular leaf spot,True,0.9291707277297974,376,False
+cucumber_angular_leaf_spot_217,cucumber angular leaf spot,cucumber_angular_leaf_spot_64,train,cucumber angular leaf spot,True,0.948245406150818,327,False
+cucumber_angular_leaf_spot_261,cucumber angular leaf spot,cucumber_angular_leaf_spot_219,train,cucumber angular leaf spot,True,0.9537431001663208,417,False
+cucumber_angular_leaf_spot_286,cucumber angular leaf spot,cucumber_angular_leaf_spot_39,train,cucumber angular leaf spot,True,0.9706687927246094,663,False
+cucumber_angular_leaf_spot_292,cucumber angular leaf spot,cucumber_angular_leaf_spot_17,train,cucumber angular leaf spot,True,0.8693675994873047,326,False
+cucumber_angular_leaf_spot_41,cucumber angular leaf spot,cucumber_angular_leaf_spot_142,train,cucumber angular leaf spot,True,0.9048359394073486,507,False
+cucumber_angular_leaf_spot_41,cucumber angular leaf spot,cucumber_angular_leaf_spot_85,train,cucumber angular leaf spot,True,0.8558847904205322,408,False
+cucumber_angular_leaf_spot_41,cucumber angular leaf spot,cucumber_angular_leaf_spot_35,train,cucumber angular leaf spot,True,0.8541284799575806,395,False
+cucumber_angular_leaf_spot_41,cucumber angular leaf spot,cucumber_angular_leaf_spot_107,train,cucumber angular leaf spot,True,0.8388767838478088,150,False
+cucumber_bacterial_wilt_14,cucumber bacterial wilt,cucumber_bacterial_wilt_94,train,cucumber bacterial wilt,True,0.8242053985595703,211,True
+cucumber_bacterial_wilt_184,cucumber bacterial wilt,cucumber_bacterial_wilt_google_0000,val,cucumber bacterial wilt,True,0.9261096119880676,854,False
+cucumber_bacterial_wilt_69,cucumber bacterial wilt,cucumber_bacterial_wilt_94,train,cucumber bacterial wilt,True,0.800060510635376,190,False
+cucumber_bacterial_wilt_google_0024,cucumber bacterial wilt,cucumber_bacterial_wilt_google_0000,val,cucumber bacterial wilt,True,0.8922802209854126,176,False
+cucumber_bacterial_wilt_google_0027,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0109,train,zucchini bacterial wilt,False,0.896291196346283,468,False
+cucumber_powdery_mildew_197,cucumber powdery mildew,cucumber_powdery_mildew_33,train,cucumber powdery mildew,True,0.8963452577590942,661,False
+cucumber_powdery_mildew_197,cucumber powdery mildew,cucumber_powdery_mildew_213,train,cucumber powdery mildew,True,0.903289794921875,617,False
+cucumber_powdery_mildew_38,cucumber powdery mildew,cucumber_powdery_mildew_23,train,cucumber powdery mildew,True,0.9087533950805664,355,False
+cucumber_powdery_mildew_38,cucumber powdery mildew,cucumber_powdery_mildew_138,train,cucumber powdery mildew,True,0.9667469263076782,298,False
+eggplant_cercospora_leaf_spot_33,eggplant cercospora leaf spot,eggplant_cercospora_leaf_spot_15,train,eggplant cercospora leaf spot,True,0.931471049785614,321,False
+eggplant_cercospora_leaf_spot_33,eggplant cercospora leaf spot,eggplant_cercospora_leaf_spot_182,train,eggplant cercospora leaf spot,True,0.9278782606124878,212,False
+garlic_leaf_blight_38,garlic leaf blight,garlic_leaf_blight_43,train,garlic leaf blight,True,0.8861011266708374,71,False
+garlic_leaf_blight_google_0004,garlic leaf blight,garlic_leaf_blight_google_0027,train,garlic leaf blight,True,0.9487336277961732,432,False
+garlic_rust_159,garlic rust,garlic_rust_2,train,garlic rust,True,0.9256227016448976,211,False
+garlic_rust_159,garlic rust,garlic_rust_35,train,garlic rust,True,0.9208391904830932,120,False
+garlic_rust_184,garlic rust,garlic_rust_201,train,garlic rust,True,0.9289565086364746,174,False
+garlic_rust_185,garlic rust,garlic_rust_207,train,garlic rust,True,0.90117609500885,126,False
+garlic_rust_83,garlic rust,garlic_rust_178,train,garlic rust,True,0.9664323329925536,187,False
+garlic_rust_83,garlic rust,garlic_rust_100,train,garlic rust,True,0.9488099813461304,173,False
+ginger_leaf_spot_google_0001,ginger leaf spot,ginger_leaf_spot_34,train,ginger leaf spot,True,0.8684271574020386,251,False
+ginger_leaf_spot_google_0001,ginger leaf spot,ginger_leaf_spot_244,train,ginger leaf spot,True,0.858263373374939,244,False
+grape_downy_mildew_144,grape downy mildew,grape_downy_mildew_171,train,grape downy mildew,True,0.9694519639015198,1025,False
+grape_downy_mildew_144,grape downy mildew,grape_downy_mildew_150,val,grape downy mildew,True,0.9569599628448486,560,False
+grape_downy_mildew_202,grape downy mildew,grape_downy_mildew_183,train,grape downy mildew,True,0.9222193360328674,907,False
+grape_downy_mildew_202,grape downy mildew,grape_downy_mildew_87,train,grape downy mildew,True,0.8372445106506348,630,False
+grape_downy_mildew_251,grape downy mildew,grape_downy_mildew_1,train,grape downy mildew,True,0.9651635885238647,624,False
+grape_downy_mildew_251,grape downy mildew,grape_downy_mildew_228,train,grape downy mildew,True,0.964326798915863,479,False
+grape_downy_mildew_251,grape downy mildew,grape_downy_mildew_274,train,grape downy mildew,True,0.961226224899292,434,False
+grape_downy_mildew_275,grape downy mildew,grape_downy_mildew_221,train,grape downy mildew,True,0.9809154868125916,313,False
+grape_downy_mildew_275,grape downy mildew,grape_downy_mildew_269,train,grape downy mildew,True,0.9776016473770142,246,False
+grape_downy_mildew_42,grape downy mildew,grape_downy_mildew_248,train,grape downy mildew,True,0.8845770955085754,672,False
+grape_downy_mildew_42,grape downy mildew,grape_downy_mildew_189,train,grape downy mildew,True,0.8279419541358948,366,False
+grape_downy_mildew_71,grape downy mildew,grape_downy_mildew_244,train,grape downy mildew,True,0.9077866077423096,33,False
+grape_downy_mildew_google_0067,grape downy mildew,grape_downy_mildew_google_0117,train,grape downy mildew,True,0.8864470720291138,228,False
+grape_downy_mildew_google_0193,grape downy mildew,grape_downy_mildew_google_0003,train,grape downy mildew,True,0.8839026689529419,82,False
+grape_downy_mildew_google_0193,grape downy mildew,grape_downy_mildew_google_0027,train,grape downy mildew,True,0.9613050222396852,44,False
+grape_downy_mildew_google_0256,grape downy mildew,grape_downy_mildew_google_0132,train,grape downy mildew,True,0.9067835807800292,224,False
+grape_downy_mildew_google_0294,grape downy mildew,grape_downy_mildew_google_0003,train,grape downy mildew,True,0.8786466121673584,15,False
+grape_downy_mildew_google_0415,grape downy mildew,grape_downy_mildew_google_0004,train,grape downy mildew,True,0.9352579116821288,195,False
+grape_leaf_spot_11,grape leaf spot,grape_leaf_spot_33,train,grape leaf spot,True,0.8570419549942017,37,False
+grape_leaf_spot_168,grape leaf spot,grape_leaf_spot_38,train,grape leaf spot,True,0.9670038223266602,588,False
+grape_leaf_spot_168,grape leaf spot,grape_leaf_spot_144,train,grape leaf spot,True,0.9309768676757812,153,False
+lettuce_downy_mildew_53,lettuce downy mildew,lettuce_downy_mildew_20,train,lettuce downy mildew,True,0.7847869396209717,157,False
+lettuce_downy_mildew_google_0015,lettuce downy mildew,lettuce_downy_mildew_google_0096,train,lettuce downy mildew,True,0.7816210985183716,161,False
+maple_tar_spot_google_0190,maple tar spot,maple_tar_spot_google_0011,train,maple tar spot,True,0.9082618355751038,163,False
+peach_brown_rot_Bing_0009,peach brown rot,peach_brown_rot_Google_0085,val,peach brown rot,True,0.9765831232070924,426,False
+peach_brown_rot_Bing_0124,peach brown rot,peach_brown_rot_Bing_0038,train,peach brown rot,True,0.9606571197509766,649,False
+peach_brown_rot_Bing_0269,peach brown rot,peach_brown_rot_Bing_0166,train,peach brown rot,True,0.9482864141464232,16,False
+peach_leaf_curl_google_0011,peach leaf curl,peach_leaf_curl_google_0039,train,peach leaf curl,True,0.9085130095481871,236,True
+peach_leaf_curl_google_0035,peach leaf curl,peach_leaf_curl_google_0136,train,peach leaf curl,True,0.8669649362564087,51,False
+peach_leaf_curl_google_0035,peach leaf curl,peach_leaf_curl_google_0090,train,peach leaf curl,True,0.8543919324874878,32,False
+peach_leaf_curl_google_0071,peach leaf curl,peach_leaf_curl_google_0036,val,peach leaf curl,True,0.9613703489303588,626,False
+peach_leaf_curl_google_0149,peach leaf curl,peach_leaf_curl_google_0067,train,peach leaf curl,True,0.8728611469268799,348,False
+peach_leaf_curl_google_0207,peach leaf curl,peach_leaf_curl_google_0047,train,peach leaf curl,True,0.7706800103187561,596,False
+peach_scab_Bing_0038,peach scab,peach_scab_Bing_0029,train,peach scab,True,0.8791029453277588,270,False
+peach_scab_Bing_0038,peach scab,peach_scab_Bing_0126,train,peach scab,True,0.8544678688049316,232,False
+potato_early_blight_google_0004,potato early blight,potato_early_blight_google_0345,val,potato early blight,True,0.8971774578094482,140,False
+potato_early_blight_google_0018,potato early blight,tomato_early_blight_google_0018,train,tomato early blight,False,0.8371795415878296,433,False
+potato_early_blight_google_0018,potato early blight,tomato_early_blight_google_0101,train,tomato early blight,False,0.8545438051223755,197,False
+potato_early_blight_google_0021,potato early blight,potato_early_blight_google_0007,train,potato early blight,True,0.9359904527664183,548,False
+potato_late_blight_95,potato late blight,potato_late_blight_78,train,potato late blight,True,0.8546712398529053,107,False
+potato_late_blight_google_0048,potato late blight,potato_late_blight_58,train,potato late blight,True,0.8984021544456482,446,False
+raspberry_fire_blight_Bing_0013,raspberry fire blight,raspberry_fire_blight_Bing_0011,train,raspberry fire blight,True,0.7255162000656128,325,False
+rice_blast_google_0052,rice blast,rice_blast_146,train,rice blast,True,0.9302805662155152,108,False
+rice_sheath_blight_148,rice sheath blight,ginger_sheath_blight_68,train,ginger sheath blight,False,0.936458706855774,450,False
+rice_sheath_blight_148,rice sheath blight,rice_sheath_blight_10,train,rice sheath blight,True,0.9439172744750975,379,False
+rice_sheath_blight_58,rice sheath blight,ginger_sheath_blight_91,val,ginger sheath blight,False,0.9470921754837036,235,False
+soybean_bacterial_blight_Bing_0009,soybean bacterial blight,soybean_bacterial_blight_Bing_0152,train,soybean bacterial blight,True,0.8768705725669861,39,False
+soybean_bacterial_blight_Bing_0009,soybean bacterial blight,soybean_frog_eye_leaf_spot_Bing_0044,train,soybean frog eye leaf spot,False,0.8562813997268677,26,False
+soybean_bacterial_blight_Bing_0009,soybean bacterial blight,soybean_frog_eye_leaf_spot_Google_0355,train,soybean frog eye leaf spot,False,0.8562636971473694,20,False
+soybean_downy_mildew_Bing_0023,soybean downy mildew,soybean_downy_mildew_Bing_0057,train,soybean downy mildew,True,0.7924428582191467,487,False
+soybean_downy_mildew_Bing_0023,soybean downy mildew,soybean_downy_mildew_Google_0016,train,soybean downy mildew,True,0.9761742353439332,290,False
+soybean_downy_mildew_Bing_0045,soybean downy mildew,soybean_downy_mildew_Bing_0073,train,soybean downy mildew,True,0.9629998207092284,1050,False
+soybean_frog_eye_leaf_spot_Baidu_0023,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0083,train,soybean frog eye leaf spot,True,0.8479781150817871,662,False
+soybean_frog_eye_leaf_spot_Bing_0006,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0120,val,soybean frog eye leaf spot,True,0.7553035616874695,241,False
+soybean_frog_eye_leaf_spot_Bing_0016,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0094,train,soybean frog eye leaf spot,True,0.7532854676246643,145,False
+soybean_frog_eye_leaf_spot_Bing_0029,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0075,train,soybean frog eye leaf spot,True,0.931743621826172,433,False
+soybean_frog_eye_leaf_spot_Bing_0047,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0054,train,soybean frog eye leaf spot,True,0.9614359736442566,811,False
+soybean_frog_eye_leaf_spot_Bing_0047,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0004,train,soybean frog eye leaf spot,True,0.9626846313476562,614,False
+soybean_frog_eye_leaf_spot_Bing_0047,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0018,train,soybean frog eye leaf spot,True,0.9626842737197876,614,False
+soybean_frog_eye_leaf_spot_Bing_0103,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0169,train,soybean frog eye leaf spot,True,0.9371750950813292,973,False
+soybean_frog_eye_leaf_spot_Google_0048,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0073,train,soybean frog eye leaf spot,True,0.7889149785041809,50,False
+soybean_frog_eye_leaf_spot_Google_0056,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0140,train,soybean frog eye leaf spot,True,0.88274085521698,555,True
+soybean_frog_eye_leaf_spot_Google_0096,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0063,train,soybean frog eye leaf spot,True,0.910085678100586,128,False
+soybean_frog_eye_leaf_spot_Google_0096,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0031,train,soybean frog eye leaf spot,True,0.886504590511322,79,False
+soybean_frog_eye_leaf_spot_Google_0128,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0169,train,soybean frog eye leaf spot,True,0.9373807311058044,876,False
+soybean_mosaic_Bing_0124,soybean mosaic,soybean_mosaic_Bing_0145,train,soybean mosaic,True,0.8238650560379028,463,False
+soybean_rust_Bing_0074,soybean rust,soybean_rust_Bing_0146,val,soybean rust,True,0.8649001121520996,20,False
+squash_powdery_mildew_114,squash powdery mildew,cucumber_powdery_mildew_230,train,cucumber powdery mildew,False,0.9258898496627808,740,False
+squash_powdery_mildew_114,squash powdery mildew,cucumber_powdery_mildew_223,train,cucumber powdery mildew,False,0.9073188304901124,563,False
+squash_powdery_mildew_129,squash powdery mildew,zucchini_powdery_mildew_Bing_0148,train,zucchini powdery mildew,False,0.8837988376617432,335,False
+squash_powdery_mildew_129,squash powdery mildew,squash_powdery_mildew_google_0018,train,squash powdery mildew,True,0.8966597318649292,282,False
+squash_powdery_mildew_6,squash powdery mildew,cucumber_powdery_mildew_167,train,cucumber powdery mildew,False,0.9259979724884032,437,False
+squash_powdery_mildew_6,squash powdery mildew,cucumber_powdery_mildew_52,train,cucumber powdery mildew,False,0.9055637121200562,284,False
+squash_powdery_mildew_google_0000,squash powdery mildew,squash_powdery_mildew_google_0002,val,squash powdery mildew,True,0.7939165830612183,500,False
+squash_powdery_mildew_google_0000,squash powdery mildew,squash_powdery_mildew_google_0004,train,squash powdery mildew,True,0.7318432331085205,118,False
+squash_powdery_mildew_google_0001,squash powdery mildew,squash_powdery_mildew_google_0003,train,squash powdery mildew,True,0.8551473617553711,28,False
+squash_powdery_mildew_google_0047,squash powdery mildew,squash_powdery_mildew_google_0029,train,squash powdery mildew,True,0.9280327558517456,384,False
+tomato_bacterial_leaf_spot_2,tomato bacterial leaf spot,tomato_bacterial_leaf_spot_42,train,tomato bacterial leaf spot,True,0.943339705467224,205,False
+tomato_early_blight_10,tomato early blight,tomato_early_blight_216,train,tomato early blight,True,0.868257999420166,444,False
+tomato_early_blight_118,tomato early blight,tomato_early_blight_93,train,tomato early blight,True,0.8588950634002686,451,False
+tomato_early_blight_136,tomato early blight,tomato_early_blight_216,train,tomato early blight,True,0.912599503993988,706,False
+tomato_early_blight_159,tomato early blight,tomato_early_blight_12,train,tomato early blight,True,0.920008420944214,279,True
+tomato_early_blight_159,tomato early blight,tomato_early_blight_25,train,tomato early blight,True,0.8208913207054138,123,False
+tomato_early_blight_159,tomato early blight,tomato_early_blight_89,val,tomato early blight,True,0.8247398734092712,92,True
+tomato_early_blight_160,tomato early blight,tomato_early_blight_137,train,tomato early blight,True,0.93121075630188,444,False
+tomato_early_blight_160,tomato early blight,tomato_early_blight_121,train,tomato early blight,True,0.8988163471221924,381,False
+tomato_early_blight_160,tomato early blight,tomato_early_blight_221,train,tomato early blight,True,0.9498274326324464,279,False
+tomato_early_blight_173,tomato early blight,tomato_early_blight_12,train,tomato early blight,True,0.8718547821044922,303,True
+tomato_early_blight_173,tomato early blight,tomato_early_blight_89,val,tomato early blight,True,0.8343480825424194,148,True
+tomato_early_blight_173,tomato early blight,tomato_early_blight_25,train,tomato early blight,True,0.8517864942550659,123,False
+tomato_early_blight_202,tomato early blight,tomato_early_blight_12,train,tomato early blight,True,0.8464604020118713,128,False
+tomato_early_blight_202,tomato early blight,tomato_early_blight_25,train,tomato early blight,True,0.8913678526878357,115,True
+tomato_early_blight_202,tomato early blight,tomato_early_blight_89,val,tomato early blight,True,0.8931726217269897,100,False
+tomato_early_blight_321,tomato early blight,tomato_early_blight_227,train,tomato early blight,True,0.962805151939392,320,False
+tomato_early_blight_4,tomato early blight,tomato_early_blight_182,train,tomato early blight,True,0.9286940097808838,339,False
+tomato_early_blight_62,tomato early blight,tomato_early_blight_google_0032,train,tomato early blight,True,0.9397293329238892,409,False
+tomato_early_blight_671,tomato early blight,tomato_early_blight_212,train,tomato early blight,True,0.893395185470581,68,False
+tomato_early_blight_google_0209,tomato early blight,tomato_early_blight_google_0397,train,tomato early blight,True,0.8933972120285034,289,False
+tomato_early_blight_google_0319,tomato early blight,potato_early_blight_google_0126,train,potato early blight,False,0.8827911615371704,65,False
+tomato_early_blight_google_0319,tomato early blight,tomato_early_blight_google_0081,train,tomato early blight,True,0.8378986120223999,47,False
+tomato_early_blight_google_0355,tomato early blight,tomato_early_blight_google_0024,train,tomato early blight,True,0.898193359375,362,False
+tomato_late_blight_204,tomato late blight,tomato_late_blight_81,train,tomato late blight,True,0.8240238428115845,273,False
+tomato_late_blight_61,tomato late blight,tomato_late_blight_217,train,tomato late blight,True,0.919182062149048,264,False
+tomato_leaf_mold_151,tomato leaf mold,tomato_leaf_mold_137,train,tomato leaf mold,True,0.9032212495803832,505,True
+tomato_leaf_mold_151,tomato leaf mold,tomato_leaf_mold_217,train,tomato leaf mold,True,0.9167886972427368,458,True
+tomato_leaf_mold_151,tomato leaf mold,tomato_leaf_mold_160,train,tomato leaf mold,True,0.8756853342056274,387,True
+tomato_leaf_mold_182,tomato leaf mold,tomato_leaf_mold_170,train,tomato leaf mold,True,0.8121148347854614,120,False
+tomato_leaf_mold_182,tomato leaf mold,tomato_leaf_mold_184,train,tomato leaf mold,True,0.8329809904098511,99,False
+tomato_leaf_mold_202,tomato leaf mold,tomato_leaf_mold_24,train,tomato leaf mold,True,0.8896263241767883,42,False
+tomato_leaf_mold_202,tomato leaf mold,tomato_leaf_mold_236,train,tomato leaf mold,True,0.9122042059898376,23,False
+tomato_leaf_mold_259,tomato leaf mold,tomato_leaf_mold_160,train,tomato leaf mold,True,0.8800386190414429,318,True
+tomato_leaf_mold_259,tomato leaf mold,tomato_leaf_mold_137,train,tomato leaf mold,True,0.8618023991584778,312,True
+tomato_leaf_mold_259,tomato leaf mold,tomato_leaf_mold_217,train,tomato leaf mold,True,0.8436204195022583,310,True
+tomato_leaf_mold_265,tomato leaf mold,tomato_leaf_mold_24,train,tomato leaf mold,True,0.9350408911705016,292,False
+tomato_leaf_mold_265,tomato leaf mold,tomato_leaf_mold_236,train,tomato leaf mold,True,0.9378321170806884,254,False
+tomato_leaf_mold_31,tomato leaf mold,tomato_leaf_mold_166,train,tomato leaf mold,True,0.7774136662483215,159,False
+tomato_leaf_mold_31,tomato leaf mold,tomato_leaf_mold_18,train,tomato leaf mold,True,0.8040878772735596,137,False
+tomato_leaf_mold_59,tomato leaf mold,tomato_leaf_mold_173,train,tomato leaf mold,True,0.945673167705536,108,False
+tomato_septoria_leaf_spot_18,tomato septoria leaf spot,tomato_bacterial_leaf_spot_google_0113,train,tomato bacterial leaf spot,False,0.7829221487045288,47,False
+tomato_septoria_leaf_spot_20,tomato septoria leaf spot,tomato_septoria_leaf_spot_162,val,tomato septoria leaf spot,True,0.8576873540878296,264,False
+tomato_septoria_leaf_spot_20,tomato septoria leaf spot,tomato_septoria_leaf_spot_13,train,tomato septoria leaf spot,True,0.8148282766342163,132,False
+tomato_septoria_leaf_spot_61,tomato septoria leaf spot,tomato_septoria_leaf_spot_google_0065,train,tomato septoria leaf spot,True,0.9198439121246338,662,False
+tomato_yellow_leaf_curl_virus_227,tomato yellow leaf curl virus,tomato_yellow_leaf_curl_virus_12,train,tomato yellow leaf curl virus,True,0.9550575017929076,765,False
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0235,wheat bacterial leaf streak (black chaff),rice_blast_48,train,rice blast,False,0.8460504412651062,58,False
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (10),wheat bacterial leaf streak (black chaff),wheat_bacterial_leaf_streak_(black_chaff)_Bing_0008,train,wheat bacterial leaf streak (black chaff),True,0.9727294445037842,724,False
+wheat_head_scab_Baidu_0053,wheat head scab,wheat_head_scab_Google_0135,train,wheat head scab,True,0.8881498575210571,25,True
+wheat_head_scab_Baidu_0144,wheat head scab,wheat_head_scab_Baidu_0435,train,wheat head scab,True,0.961607813835144,552,False
+wheat_head_scab_Baidu_0175,wheat head scab,wheat_head_scab_Baidu_0028,val,wheat head scab,True,0.9277071952819824,500,False
+wheat_head_scab_Baidu_0281,wheat head scab,wheat_head_scab_Baidu_0436,train,wheat head scab,True,0.976350963115692,520,False
+wheat_head_scab_Baidu_0281,wheat head scab,wheat_head_scab_Baidu_0456,train,wheat head scab,True,0.9687494039535522,397,False
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0303,train,wheat head scab,True,0.9646289944648744,468,True
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0197,train,wheat head scab,True,0.9646289944648744,468,True
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0259,train,wheat head scab,True,0.957832396030426,380,True
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0201,train,wheat head scab,True,0.9449506998062134,337,True
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0036,train,wheat head scab,True,0.9631303548812866,308,False
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0424,train,wheat head scab,True,0.9424034357070924,242,True
+wheat_head_scab_Baidu_0310,wheat head scab,wheat_head_scab_Baidu_0050,val,wheat head scab,True,0.9132229089736938,235,True
+wheat_head_scab_Baidu_0332,wheat head scab,wheat_head_scab_Baidu_0090,train,wheat head scab,True,0.9378893375396729,321,False
+wheat_head_scab_Baidu_0431,wheat head scab,wheat_head_scab_Baidu_0253,train,wheat head scab,True,0.969550848007202,737,False
+wheat_head_scab_Baidu_0434,wheat head scab,wheat_head_scab_Baidu_0035,train,wheat head scab,True,0.9315068125724792,216,False
+wheat_head_scab_Bing_0023,wheat head scab,wheat_head_scab_Bing_0016,val,wheat head scab,True,0.9709160923957824,224,False
+wheat_head_scab_Bing_0023,wheat head scab,wheat_head_scab_Bing_0228,train,wheat head scab,True,0.8874297738075256,105,False
+wheat_head_scab_Bing_0245,wheat head scab,wheat_head_scab_Bing_0010,train,wheat head scab,True,0.9037402272224426,112,False
+wheat_head_scab_Bing_0245,wheat head scab,wheat_head_scab_Google_0126,train,wheat head scab,True,0.9011588096618652,90,False
+wheat_head_scab_Bing_0287,wheat head scab,wheat_head_scab_Bing_0269,train,wheat head scab,True,0.967149257659912,54,False
+wheat_head_scab_Bing_0319,wheat head scab,wheat_head_scab_Bing_0269,train,wheat head scab,True,0.94852876663208,160,False
+wheat_leaf_rust_Google_0339,wheat leaf rust,wheat_leaf_rust_Google_0387,train,wheat leaf rust,True,0.7071293592453003,51,False
+wheat_loose_smut_Baidu_0023,wheat loose smut,wheat_loose_smut_Bing_0092,train,wheat loose smut,True,0.9033321142196656,757,False
+wheat_loose_smut_Baidu_0023,wheat loose smut,wheat_loose_smut_Bing_0206,train,wheat loose smut,True,0.7897578477859497,201,False
+wheat_loose_smut_Bing_0004,wheat loose smut,wheat_loose_smut_Bing_0092,train,wheat loose smut,True,0.960660457611084,957,False
+wheat_loose_smut_Bing_0004,wheat loose smut,wheat_loose_smut_Bing_0206,train,wheat loose smut,True,0.8013273477554321,260,False
+wheat_loose_smut_Bing_0178,wheat loose smut,wheat_loose_smut_Bing_0163,train,wheat loose smut,True,0.8445142507553101,137,False
+wheat_loose_smut_Bing_0245,wheat loose smut,wheat_loose_smut_Bing_0389,train,wheat loose smut,True,0.878233790397644,174,False
+wheat_loose_smut_Bing_0264,wheat loose smut,wheat_loose_smut_Bing_0093,train,wheat loose smut,True,0.728805661201477,55,False
+wheat_loose_smut_Bing_0264,wheat loose smut,wheat_loose_smut_Bing_0033,train,wheat loose smut,True,0.7305712699890137,49,False
+wheat_loose_smut_Bing_0290,wheat loose smut,wheat_loose_smut_Bing_0000,train,wheat loose smut,True,0.7939671277999878,399,False
+wheat_loose_smut_Bing_0290,wheat loose smut,wheat_loose_smut_Google_0007,train,wheat loose smut,True,0.8008614182472229,388,False
+wheat_loose_smut_Bing_0290,wheat loose smut,wheat_loose_smut_Bing_0197,train,wheat loose smut,True,0.80058753490448,386,False
+wheat_loose_smut_Bing_0290,wheat loose smut,wheat_loose_smut_Bing_0077,train,wheat loose smut,True,0.8114854693412781,357,False
+wheat_loose_smut_Google_0043,wheat loose smut,wheat_loose_smut_Bing_0126,train,wheat loose smut,True,0.9677991271018982,447,False
+wheat_loose_smut_Google_0043,wheat loose smut,wheat_loose_smut_Bing_0047,train,wheat loose smut,True,0.961100459098816,276,False
+wheat_powdery_mildew_Baidu_0181,wheat powdery mildew,wheat_powdery_mildew_Baidu_0189,val,wheat powdery mildew,True,0.9147943258285522,685,False
+wheat_powdery_mildew_Baidu_0206,wheat powdery mildew,wheat_powdery_mildew_Baidu_0205,train,wheat powdery mildew,True,0.8779021501541138,240,False
+wheat_powdery_mildew_Baidu_0295,wheat powdery mildew,wheat_powdery_mildew_Baidu_0027,train,wheat powdery mildew,True,0.8526158332824707,15,False
+wheat_powdery_mildew_Bing_0014,wheat powdery mildew,wheat_powdery_mildew_Bing_0028,train,wheat powdery mildew,True,0.816775918006897,181,False
+wheat_powdery_mildew_Bing_0016,wheat powdery mildew,wheat_powdery_mildew_Bing_0111,train,wheat powdery mildew,True,0.9519538879394532,1084,False
+wheat_powdery_mildew_Bing_0170,wheat powdery mildew,wheat_powdery_mildew_Bing_0004,val,wheat powdery mildew,True,0.9408614635467528,285,False
+wheat_powdery_mildew_Google_0014,wheat powdery mildew,wheat_powdery_mildew_Bing_0270,train,wheat powdery mildew,True,0.8804030418395996,143,False
+wheat_powdery_mildew_Google_0051,wheat powdery mildew,wheat_powdery_mildew_Bing_0111,train,wheat powdery mildew,True,0.897910475730896,278,False
+wheat_powdery_mildew_Google_0122,wheat powdery mildew,wheat_powdery_mildew_Bing_0083,train,wheat powdery mildew,True,0.857628583908081,39,True
+wheat_powdery_mildew_Google_0122,wheat powdery mildew,wheat_powdery_mildew_Bing_0011,train,wheat powdery mildew,True,0.859886109828949,28,True
+wheat_powdery_mildew_Google_0122,wheat powdery mildew,garlic_rust_google_0088,train,garlic rust,False,0.8801512122154236,16,False
+wheat_powdery_mildew_Google_0329,wheat powdery mildew,wheat_powdery_mildew_Google_0390,train,wheat powdery mildew,True,0.7836098670959473,467,False
+wheat_stem_rust_Baidu_0003,wheat stem rust,wheat_stem_rust_Bing_0065,train,wheat stem rust,True,0.9099668860435486,67,False
+wheat_stem_rust_Baidu_0003,wheat stem rust,wheat_stem_rust_Baidu_0210,train,wheat stem rust,True,0.890794038772583,64,False
+wheat_stem_rust_Baidu_0003,wheat stem rust,wheat_stem_rust_Google_0312,train,wheat stem rust,True,0.8752108812332153,52,False
+wheat_stem_rust_Bing_0143,wheat stem rust,wheat_stem_rust_Bing_0231,train,wheat stem rust,True,0.7829008102416992,239,False
+wheat_stem_rust_Google_0006,wheat stem rust,wheat_stem_rust_Bing_0231,train,wheat stem rust,True,0.921700119972229,356,False
+wheat_stem_rust_Google_0071,wheat stem rust,wheat_stem_rust_Bing_0231,train,wheat stem rust,True,0.8387565016746521,314,False
+wheat_stripe_rust_Baidu_0143,wheat stripe rust,wheat_stripe_rust_Baidu_0423,train,wheat stripe rust,True,0.8430123925209045,94,False
+wheat_stripe_rust_Baidu_0317,wheat stripe rust,wheat_stripe_rust_Baidu_0422,train,wheat stripe rust,True,0.910223126411438,167,False
+wheat_stripe_rust_Baidu_0349,wheat stripe rust,wheat_stripe_rust_Baidu_0204,val,wheat stripe rust,True,0.9722784757614136,705,False
+wheat_stripe_rust_Baidu_0349,wheat stripe rust,wheat_stripe_rust_Bing_0163,train,wheat stripe rust,True,0.8748496174812317,15,False
+wheat_stripe_rust_Baidu_0420,wheat stripe rust,wheat_stripe_rust_Baidu_0046,train,wheat stripe rust,True,0.964147925376892,397,False
+wheat_stripe_rust_Baidu_0420,wheat stripe rust,wheat_stripe_rust_Baidu_0365,train,wheat stripe rust,True,0.9340444803237916,268,False
+wheat_stripe_rust_Baidu_0420,wheat stripe rust,wheat_stripe_rust_Baidu_0449,train,wheat stripe rust,True,0.9083062410354614,87,False
+wheat_stripe_rust_Baidu_0448,wheat stripe rust,wheat_stripe_rust_Baidu_0321,train,wheat stripe rust,True,0.9413470029830932,201,False
+wheat_stripe_rust_Bing_0002,wheat stripe rust,wheat_powdery_mildew_Baidu_0022,train,wheat powdery mildew,False,0.8545268774032593,16,False
+wheat_stripe_rust_Bing_0111,wheat stripe rust,wheat_stripe_rust_Bing_0026,val,wheat stripe rust,True,0.949105978012085,263,False
+wheat_stripe_rust_Bing_0111,wheat stripe rust,wheat_stripe_rust_Bing_0185,train,wheat stripe rust,True,0.915328085422516,199,False
+wheat_stripe_rust_Google_0029,wheat stripe rust,wheat_stripe_rust_Bing_0162,train,wheat stripe rust,True,0.8589436411857605,32,False
+wheat_stripe_rust_Google_0045,wheat stripe rust,wheat_powdery_mildew_Baidu_0022,train,wheat powdery mildew,False,0.8545268774032593,16,False
+wheat_stripe_rust_Google_0148,wheat stripe rust,wheat_stripe_rust_Bing_0162,train,wheat stripe rust,True,0.9904133677482604,396,False
+zucchini_bacterial_wilt_Bing_0003,zucchini bacterial wilt,cucumber_bacterial_wilt_google_0015,train,cucumber bacterial wilt,False,0.9041368961334229,57,False
+zucchini_bacterial_wilt_Bing_0003,zucchini bacterial wilt,zucchini_bacterial_wilt_Bing_0077,train,zucchini bacterial wilt,True,0.912167191505432,49,False
+zucchini_downy_mildew_Bing_0084,zucchini downy mildew,zucchini_downy_mildew_Bing_0272,train,zucchini downy mildew,True,0.9092556238174438,767,False
+zucchini_powdery_mildew_Google_0157,zucchini powdery mildew,zucchini_powdery_mildew_Google_0367,train,zucchini powdery mildew,True,0.8857331275939941,282,False

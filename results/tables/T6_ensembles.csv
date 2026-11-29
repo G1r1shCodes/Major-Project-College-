@@ -1,0 +1,6 @@
+Ensemble,Models,Test acc,Test macro-F1,Top-5,Copy-free acc,Copy-free macro-F1
+PC24 ViT-B family,6,87.0463,84.1242,98.6477,85.3617,82.0547
+DINOv2 ViT-B family,2,86.4769,83.4678,98.5765,84.9362,82.0009
+DINOv2 ViT-L family,2,86.9039,84.2534,98.1495,85.4468,82.7386
+FINAL: equal weight per family,10,87.7580,85.3403,98.7900,86.3830,83.9834
+secondary: equal weight per model,10,87.6157,84.7806,98.8612,86.1277,83.1795

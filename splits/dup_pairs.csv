@@ -1,0 +1,846 @@
+image_a,split_a,disease_a,image_b,split_b,disease_b,hamming,thumb_corr,same_label
+apple_black_rot_1.jpg,train,apple black rot,apple_scab_66.jpg,test,apple scab,1,0.999,False
+apple_black_rot_6.jpg,train,apple black rot,apple_black_rot_144.jpg,test,apple black rot,0,1.000,True
+apple_black_rot_80.jpg,train,apple black rot,grape_black_rot_42.jpg,train,grape black rot,0,1.000,False
+apple_mosaic_virus_google_0001.jpg,train,apple mosaic virus,apple_mosaic_virus_google_0013.jpg,train,apple mosaic virus,4,0.999,True
+apple_rust_162.jpg,train,apple rust,apple_scab_76.jpg,train,apple scab,0,1.000,False
+apple_rust_30.jpg,train,apple rust,apple_scab_33.jpg,train,apple scab,2,0.999,False
+apple_rust_78.jpg,train,apple rust,apple_scab_65.jpg,train,apple scab,0,1.000,False
+banana_anthracnose_Bing_0023.jpg,train,banana anthracnose,banana_anthracnose_Bing_0075.jpg,train,banana anthracnose,0,1.000,True
+banana_anthracnose_Bing_0035.jpg,train,banana anthracnose,banana_anthracnose_Bing_0068.jpg,train,banana anthracnose,1,0.999,True
+banana_anthracnose_Bing_0065.jpg,train,banana anthracnose,banana_anthracnose_Bing_0300.jpg,train,banana anthracnose,0,1.000,True
+banana_black_leaf_streak_Baidu_0002.jpg,val,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (23).jpg,train,banana black leaf streak,4,0.946,True
+banana_black_leaf_streak_Baidu_0039.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (102).jpg,train,banana black leaf streak,0,0.999,True
+banana_black_leaf_streak_Baidu_0039.jpg,train,banana black leaf streak,banana_panama_disease_5.jpg,train,banana panama disease,0,1.000,False
+banana_black_leaf_streak_Bing_0003.jpg,train,banana black leaf streak,banana_black_leaf_streak_Bing_0073.jpg,val,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0005.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (30).jpg,train,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0005.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (34).jpg,train,banana black leaf streak,2,0.999,True
+banana_black_leaf_streak_Bing_0026.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (52).jpg,train,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0029.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (42).jpg,test,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0046.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (7).jpg,val,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0056.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (55).jpg,val,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0056.jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (9).jpg,train,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_Bing_0136.jpg,train,banana black leaf streak,banana_cordana_leaf_spot_Bing_0008.jpg,train,banana cordana leaf spot,1,1.000,False
+banana_black_leaf_streak_Bing_0165.jpg,val,banana black leaf streak,banana_cordana_leaf_spot_Bing_0097.jpg,val,banana cordana leaf spot,0,1.000,False
+banana_black_leaf_streak_banana black sigatoka (102).jpg,train,banana black leaf streak,banana_panama_disease_5.jpg,train,banana panama disease,0,0.999,False
+banana_black_leaf_streak_banana black sigatoka (15).jpg,val,banana black leaf streak,banana_panama_disease_google_0062.jpg,train,banana panama disease,0,1.000,False
+banana_black_leaf_streak_banana black sigatoka (29).jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (6).jpg,train,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_banana black sigatoka (30).jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (34).jpg,train,banana black leaf streak,2,0.999,True
+banana_black_leaf_streak_banana black sigatoka (4).jpg,train,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (75).jpg,train,banana black leaf streak,0,1.000,True
+banana_black_leaf_streak_banana black sigatoka (55).jpg,val,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (9).jpg,train,banana black leaf streak,0,1.000,True
+banana_bunchy_top_Bing_0026.jpg,train,banana bunchy top,banana_bunchy_top_Bing_0247.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0045.jpg,train,banana bunchy top,banana_bunchy_top_Google_0031.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0081.jpg,train,banana bunchy top,banana_bunchy_top_Bing_0251.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0095.jpg,train,banana bunchy top,banana_bunchy_top_Google_0026.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0119.jpg,train,banana bunchy top,banana_bunchy_top_Bing_0172.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0122.jpg,val,banana bunchy top,banana_bunchy_top_Bing_0245.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0141.jpg,train,banana bunchy top,banana_bunchy_top_Bing_0347.jpg,train,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0141.jpg,train,banana bunchy top,banana_bunchy_top_Google_0159.jpg,val,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0189.jpg,train,banana bunchy top,banana_bunchy_top_Bing_0152.jpg,test,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0242.jpg,val,banana bunchy top,banana_bunchy_top_Bing_0345.jpg,val,banana bunchy top,0,1.000,True
+banana_bunchy_top_Bing_0347.jpg,train,banana bunchy top,banana_bunchy_top_Google_0159.jpg,val,banana bunchy top,0,1.000,True
+banana_cigar_end_rot_Bing_0011.jpg,train,banana cigar end rot,banana_cigar_end_rot_Google_0035.jpg,train,banana cigar end rot,0,1.000,True
+banana_cigar_end_rot_Bing_0071.jpg,train,banana cigar end rot,banana_cigar_end_rot_Bing_0014.jpg,test,banana cigar end rot,0,0.999,True
+banana_cigar_end_rot_Google_0010.jpg,train,banana cigar end rot,banana_cigar_end_rot_Bing_0002.jpg,test,banana cigar end rot,0,1.000,True
+banana_cordana_leaf_spot_Bing_0005.jpg,train,banana cordana leaf spot,banana_cordana_leaf_spot_Google_0014.jpg,train,banana cordana leaf spot,0,1.000,True
+banana_panama_disease_109.jpg,val,banana panama disease,banana_panama_disease_25.jpg,train,banana panama disease,2,0.971,True
+basil_downy_mildew_google_0016.jpg,train,basil downy mildew,basil_downy_mildew_google_0057.jpg,train,basil downy mildew,5,0.969,True
+bean_halo_blight_google_0032.jpg,train,bean halo blight,grape_leaf_spot_google_0060.jpg,train,grape leaf spot,0,1.000,False
+bean_halo_blight_google_0032.jpg,train,bean halo blight,potato_early_blight_google_0071.jpg,train,potato early blight,0,1.000,False
+bean_halo_blight_google_0078.jpg,train,bean halo blight,potato_early_blight_google_0215.jpg,train,potato early blight,2,0.998,False
+bean_rust_182.jpg,train,bean rust,soybean_rust_Baidu_0072.jpg,train,soybean rust,0,1.000,False
+bean_rust_202.jpg,train,bean rust,soybean_rust_Baidu_0045.jpg,train,soybean rust,5,0.997,False
+bean_rust_4.jpg,train,bean rust,soybean_rust_Baidu_0002.jpg,train,soybean rust,0,1.000,False
+bean_rust_41.jpg,train,bean rust,soybean_rust_Baidu_0035.jpg,train,soybean rust,0,1.000,False
+bean_rust_52.jpg,train,bean rust,soybean_rust_Baidu_0058.jpg,train,soybean rust,2,1.000,False
+bean_rust_google_0030.jpg,train,bean rust,bean_rust_google_0130.jpg,test,bean rust,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0000.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Google_0000.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0009.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Google_0024.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0010.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0112.jpg,train,bell pepper bacterial spot,0,0.999,True
+bell_pepper_bacterial_spot_Bing_0013.jpg,val,bell pepper bacterial spot,bell_pepper_bacterial_spot_Google_0004.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0027.jpg,val,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0068.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0044.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0227.jpg,val,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0069.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Google_0160.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0108.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Google_0008.jpg,train,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Google_0032.jpg,train,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0164.jpg,test,bell pepper bacterial spot,0,1.000,True
+bell_pepper_bacterial_spot_Google_0050.jpg,train,bell pepper bacterial spot,bell_pepper_frogeye_leaf_spot_Google_0019.jpg,test,bell pepper frogeye leaf spot,1,1.000,False
+bell_pepper_bacterial_spot_Google_0061.jpg,val,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0019.jpg,test,bell pepper bacterial spot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0001.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0201.jpg,train,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0003.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Google_0006.jpg,train,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0005.jpg,val,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0046.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0006.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0104.jpg,train,bell pepper blossom end rot,0,0.999,True
+bell_pepper_blossom_end_rot_Bing_0010.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0052.jpg,train,bell pepper blossom end rot,1,0.998,True
+bell_pepper_blossom_end_rot_Bing_0016.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0049.jpg,train,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0024.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0062.jpg,train,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0025.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Google_0044.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0076.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Google_0038.jpg,train,bell pepper blossom end rot,1,0.999,True
+bell_pepper_blossom_end_rot_Bing_0076.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0008.jpg,test,bell pepper blossom end rot,1,0.999,True
+bell_pepper_blossom_end_rot_Bing_0143.jpg,val,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Google_0294.jpg,val,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0143.jpg,val,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0112.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Google_0038.jpg,train,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0008.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_blossom_end_rot_Google_0294.jpg,val,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0112.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_frogeye_leaf_spot_Bing_0000.jpg,train,bell pepper frogeye leaf spot,bell_pepper_frogeye_leaf_spot_Google_0000.jpg,train,bell pepper frogeye leaf spot,0,1.000,True
+bell_pepper_frogeye_leaf_spot_Bing_0007.jpg,val,bell pepper frogeye leaf spot,soybean_frog_eye_leaf_spot_Bing_0217.jpg,train,soybean frog eye leaf spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0007.jpg,val,bell pepper frogeye leaf spot,tobacco_frogeye_leaf_spot_Bing_0002.jpg,test,tobacco frogeye leaf spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0010.jpg,train,bell pepper frogeye leaf spot,tobacco_frogeye_leaf_spot_Bing_0005.jpg,train,tobacco frogeye leaf spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0011.jpg,train,bell pepper frogeye leaf spot,bell_pepper_bacterial_spot_Bing_0002.jpg,test,bell pepper bacterial spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0016.jpg,train,bell pepper frogeye leaf spot,soybean_frog_eye_leaf_spot_Bing_0009.jpg,train,soybean frog eye leaf spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0036.jpg,train,bell pepper frogeye leaf spot,soybean_frog_eye_leaf_spot_Bing_0154.jpg,train,soybean frog eye leaf spot,0,1.000,False
+bell_pepper_frogeye_leaf_spot_Bing_0183.jpg,train,bell pepper frogeye leaf spot,tobacco_frogeye_leaf_spot_Bing_0274.jpg,train,tobacco frogeye leaf spot,0,1.000,False
+bell_pepper_powdery_mildew_Bing_0031.jpg,val,bell pepper powdery mildew,bell_pepper_powdery_mildew_Bing_0107.jpg,train,bell pepper powdery mildew,0,1.000,True
+bell_pepper_powdery_mildew_Bing_0036.jpg,train,bell pepper powdery mildew,bell_pepper_powdery_mildew_Bing_0143.jpg,train,bell pepper powdery mildew,1,1.000,True
+bell_pepper_powdery_mildew_Bing_0036.jpg,train,bell pepper powdery mildew,bell_pepper_powdery_mildew_Bing_0001.jpg,test,bell pepper powdery mildew,1,1.000,True
+bell_pepper_powdery_mildew_Bing_0143.jpg,train,bell pepper powdery mildew,bell_pepper_powdery_mildew_Bing_0001.jpg,test,bell pepper powdery mildew,0,1.000,True
+blueberry_anthracnose_Bing_0000.jpg,train,blueberry anthracnose,blueberry_anthracnose_Google_0003.jpg,train,blueberry anthracnose,0,1.000,True
+blueberry_anthracnose_Bing_0037.jpg,train,blueberry anthracnose,blueberry_rust_google_0127.jpg,train,blueberry rust,0,1.000,False
+blueberry_anthracnose_Bing_0052.jpg,val,blueberry anthracnose,blueberry_anthracnose_Bing_0114.jpg,train,blueberry anthracnose,3,0.993,True
+blueberry_anthracnose_Bing_0053.jpg,train,blueberry anthracnose,blueberry_anthracnose_Bing_0078.jpg,train,blueberry anthracnose,1,1.000,True
+blueberry_anthracnose_Bing_0055.jpg,train,blueberry anthracnose,blueberry_anthracnose_Google_0011.jpg,train,blueberry anthracnose,0,1.000,True
+blueberry_botrytis_blight_Bing_0004.jpg,val,blueberry botrytis blight,blueberry_botrytis_blight_Bing_0035.jpg,train,blueberry botrytis blight,1,1.000,True
+blueberry_mummy_berry_Bing_0001.jpg,train,blueberry mummy berry,blueberry_mummy_berry_Bing_0058.jpg,train,blueberry mummy berry,0,1.000,True
+blueberry_mummy_berry_Bing_0001.jpg,train,blueberry mummy berry,blueberry_mummy_berry_Bing_0330.jpg,train,blueberry mummy berry,1,1.000,True
+blueberry_mummy_berry_Bing_0027.jpg,train,blueberry mummy berry,blueberry_mummy_berry_Bing_0087.jpg,train,blueberry mummy berry,1,1.000,True
+blueberry_mummy_berry_Bing_0058.jpg,train,blueberry mummy berry,blueberry_mummy_berry_Bing_0330.jpg,train,blueberry mummy berry,1,1.000,True
+blueberry_scorch_Google_0081.jpg,train,blueberry scorch,blueberry_scorch_Bing_0011.jpg,test,blueberry scorch,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0005.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Google_0007.jpg,train,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0005.jpg,train,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0008.jpg,val,broccoli ring spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0005.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0001.jpg,train,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0005.jpg,train,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0000.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0012.jpg,train,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0054.jpg,train,broccoli ring spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0012.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0000.jpg,val,cabbage alternaria leaf spot,1,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0012.jpg,train,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0001.jpg,train,cauliflower alternaria leaf spot,1,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0012.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Google_0005.jpg,test,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0017.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0039.jpg,train,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0017.jpg,train,broccoli alternaria leaf spot,tobacco_brown_spot_Bing_0003.jpg,test,tobacco brown spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0017.jpg,train,broccoli alternaria leaf spot,tobacco_brown_spot_Bing_0044.jpg,test,tobacco brown spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0020.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0054.jpg,test,broccoli alternaria leaf spot,0,0.997,True
+broccoli_alternaria_leaf_spot_Bing_0035.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0019.jpg,test,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0037.jpg,val,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0010.jpg,train,broccoli ring spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0039.jpg,train,broccoli alternaria leaf spot,tobacco_brown_spot_Bing_0003.jpg,test,tobacco brown spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0039.jpg,train,broccoli alternaria leaf spot,tobacco_brown_spot_Bing_0044.jpg,test,tobacco brown spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0042.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0065.jpg,train,cabbage alternaria leaf spot,1,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0061.jpg,train,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0087.jpg,val,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Bing_0061.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0004.jpg,val,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0081.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0002.jpg,train,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0081.jpg,train,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0011.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0087.jpg,val,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0004.jpg,val,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0091.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0094.jpg,train,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0158.jpg,train,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0037.jpg,train,broccoli ring spot,1,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0158.jpg,train,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0004.jpg,train,cauliflower alternaria leaf spot,1,1.000,False
+broccoli_alternaria_leaf_spot_Google_0007.jpg,train,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0008.jpg,val,broccoli ring spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Google_0007.jpg,train,broccoli alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0001.jpg,train,cabbage alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Google_0007.jpg,train,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0000.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Google_0042.jpg,val,broccoli alternaria leaf spot,cauliflower_bacterial_soft_rot_Google_0186.jpg,train,cauliflower bacterial soft rot,0,1.000,False
+broccoli_alternaria_leaf_spot_Google_0278.jpg,val,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0021.jpg,test,broccoli alternaria leaf spot,0,1.000,True
+broccoli_alternaria_leaf_spot_Google_0278.jpg,val,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0045.jpg,test,broccoli alternaria leaf spot,0,0.999,True
+broccoli_downy_mildew_google_0041.jpg,train,broccoli downy mildew,cabbage_downy_mildew_Bing_0021.jpg,train,cabbage downy mildew,0,1.000,False
+broccoli_downy_mildew_google_0056.jpg,train,broccoli downy mildew,lettuce_downy_mildew_google_0002.jpg,train,lettuce downy mildew,0,1.000,False
+broccoli_ring_spot_Bing_0008.jpg,val,broccoli ring spot,cabbage_alternaria_leaf_spot_google_0001.jpg,train,cabbage alternaria leaf spot,0,1.000,False
+broccoli_ring_spot_Bing_0008.jpg,val,broccoli ring spot,cauliflower_alternaria_leaf_spot_google_0000.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_ring_spot_Bing_0024.jpg,train,broccoli ring spot,broccoli_alternaria_leaf_spot_Bing_0060.jpg,test,broccoli alternaria leaf spot,1,1.000,False
+broccoli_ring_spot_Bing_0037.jpg,train,broccoli ring spot,cauliflower_alternaria_leaf_spot_google_0004.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_ring_spot_Bing_0054.jpg,train,broccoli ring spot,cabbage_alternaria_leaf_spot_google_0000.jpg,val,cabbage alternaria leaf spot,1,1.000,False
+broccoli_ring_spot_Bing_0054.jpg,train,broccoli ring spot,cauliflower_alternaria_leaf_spot_google_0001.jpg,train,cauliflower alternaria leaf spot,1,1.000,False
+broccoli_ring_spot_Bing_0054.jpg,train,broccoli ring spot,broccoli_alternaria_leaf_spot_Google_0005.jpg,test,broccoli alternaria leaf spot,0,1.000,False
+broccoli_ring_spot_Google_0006.jpg,train,broccoli ring spot,cauliflower_alternaria_leaf_spot_google_0118.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0000.jpg,val,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0001.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0000.jpg,val,cabbage alternaria leaf spot,broccoli_alternaria_leaf_spot_Google_0005.jpg,test,broccoli alternaria leaf spot,1,1.000,False
+cabbage_alternaria_leaf_spot_google_0001.jpg,train,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0000.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0002.jpg,train,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0011.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0013.jpg,train,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0028.jpg,test,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0072.jpg,train,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0051.jpg,train,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_alternaria_leaf_spot_google_0075.jpg,train,cabbage alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0061.jpg,test,cauliflower alternaria leaf spot,0,1.000,False
+cabbage_black_rot_Bing_0003.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0035.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0005.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0060.jpg,val,cabbage black rot,0,0.999,True
+cabbage_black_rot_Bing_0009.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0228.jpg,train,cabbage black rot,1,0.999,True
+cabbage_black_rot_Bing_0010.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0038.jpg,train,cabbage black rot,1,1.000,True
+cabbage_black_rot_Bing_0013.jpg,train,cabbage black rot,cabbage_black_rot_Google_0110.jpg,test,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0016.jpg,train,cabbage black rot,cabbage_black_rot_Google_0090.jpg,val,cabbage black rot,1,1.000,True
+cabbage_black_rot_Bing_0029.jpg,train,cabbage black rot,cabbage_black_rot_Google_0101.jpg,test,cabbage black rot,1,1.000,True
+cabbage_black_rot_Bing_0042.jpg,train,cabbage black rot,cabbage_black_rot_Google_0341.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0062.jpg,train,cabbage black rot,cabbage_black_rot_Google_0205.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0065.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0007.jpg,test,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0072.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0135.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0115.jpg,val,cabbage black rot,cabbage_black_rot_Google_0094.jpg,train,cabbage black rot,1,1.000,True
+cabbage_black_rot_Bing_0178.jpg,train,cabbage black rot,cabbage_black_rot_Google_0247.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0211.jpg,train,cabbage black rot,cabbage_black_rot_Google_0030.jpg,train,cabbage black rot,0,1.000,True
+cabbage_black_rot_Bing_0218.jpg,train,cabbage black rot,cabbage_black_rot_Google_0175.jpg,train,cabbage black rot,3,0.986,True
+cabbage_black_rot_Google_0060.jpg,train,cabbage black rot,cabbage_black_rot_Bing_0218 - Copy.jpg,test,cabbage black rot,2,0.990,True
+cabbage_downy_mildew_Bing_0004.jpg,val,cabbage downy mildew,cabbage_downy_mildew_Bing_0045.jpg,train,cabbage downy mildew,1,1.000,True
+cabbage_downy_mildew_Bing_0009.jpg,train,cabbage downy mildew,cabbage_downy_mildew_Bing_0039.jpg,test,cabbage downy mildew,0,0.999,True
+cabbage_downy_mildew_Bing_0024.jpg,train,cabbage downy mildew,cabbage_downy_mildew_Bing_0160.jpg,train,cabbage downy mildew,4,0.987,True
+cabbage_downy_mildew_Bing_0093.jpg,train,cabbage downy mildew,cabbage_downy_mildew_Bing_0234.jpg,train,cabbage downy mildew,0,1.000,True
+cabbage_downy_mildew_Bing_0177.jpg,train,cabbage downy mildew,zucchini_downy_mildew_Bing_0114.jpg,train,zucchini downy mildew,0,1.000,False
+carrot_alternaria_leaf_blight_Bing_0000.jpg,val,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Google_0026.jpg,train,carrot alternaria leaf blight,1,1.000,True
+carrot_alternaria_leaf_blight_Bing_0001.jpg,train,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0146.jpg,val,carrot alternaria leaf blight,3,1.000,True
+carrot_alternaria_leaf_blight_Bing_0001.jpg,train,carrot alternaria leaf blight,carrot_cercospora_leaf_blight_Bing_0059.jpg,val,carrot cercospora leaf blight,3,1.000,False
+carrot_alternaria_leaf_blight_Bing_0003.jpg,train,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0161.jpg,test,carrot alternaria leaf blight,0,1.000,True
+carrot_alternaria_leaf_blight_Bing_0010.jpg,train,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0036.jpg,train,carrot alternaria leaf blight,1,1.000,True
+carrot_alternaria_leaf_blight_Bing_0011.jpg,train,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0075.jpg,test,carrot alternaria leaf blight,1,0.999,True
+carrot_alternaria_leaf_blight_Bing_0023.jpg,train,carrot alternaria leaf blight,carrot_alternaria_leaf_blight_Bing_0070.jpg,train,carrot alternaria leaf blight,2,0.999,True
+carrot_alternaria_leaf_blight_Bing_0146.jpg,val,carrot alternaria leaf blight,carrot_cercospora_leaf_blight_Bing_0059.jpg,val,carrot cercospora leaf blight,0,1.000,False
+carrot_alternaria_leaf_blight_Bing_0158.jpg,val,carrot alternaria leaf blight,carrot_cercospora_leaf_blight_Bing_0016.jpg,train,carrot cercospora leaf blight,0,1.000,False
+carrot_alternaria_leaf_blight_Bing_0178.jpg,train,carrot alternaria leaf blight,carrot_cercospora_leaf_blight_Bing_0011.jpg,train,carrot cercospora leaf blight,0,1.000,False
+carrot_cercospora_leaf_blight_Bing_0082.jpg,train,carrot cercospora leaf blight,carrot_cercospora_leaf_blight_Bing_0009.jpg,test,carrot cercospora leaf blight,0,1.000,True
+carrot_cercospora_leaf_blight_Bing_0082.jpg,train,carrot cercospora leaf blight,carrot_cercospora_leaf_blight_Bing_0055.jpg,test,carrot cercospora leaf blight,0,1.000,True
+cauliflower_alternaria_leaf_spot_170.jpg,val,cauliflower alternaria leaf spot,cauliflower_alternaria_leaf_spot_9.jpg,train,cauliflower alternaria leaf spot,0,1.000,True
+cauliflower_alternaria_leaf_spot_google_0001.jpg,train,cauliflower alternaria leaf spot,broccoli_alternaria_leaf_spot_Google_0005.jpg,test,broccoli alternaria leaf spot,1,1.000,False
+cauliflower_alternaria_leaf_spot_google_0021.jpg,train,cauliflower alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0026.jpg,test,cabbage alternaria leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0038.jpg,train,cauliflower alternaria leaf spot,cauliflower_bacterial_soft_rot_Bing_0001.jpg,train,cauliflower bacterial soft rot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0038.jpg,train,cauliflower alternaria leaf spot,cauliflower_bacterial_soft_rot_Bing_0036.jpg,train,cauliflower bacterial soft rot,1,0.998,False
+cauliflower_alternaria_leaf_spot_google_0056.jpg,train,cauliflower alternaria leaf spot,grape_leaf_spot_google_0036.jpg,val,grape leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0056.jpg,train,cauliflower alternaria leaf spot,eggplant_cercospora_leaf_spot_google_0030.jpg,test,eggplant cercospora leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0056.jpg,train,cauliflower alternaria leaf spot,tomato_bacterial_leaf_spot_google_0087.jpg,test,tomato bacterial leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0091.jpg,train,cauliflower alternaria leaf spot,cauliflower_bacterial_soft_rot_Bing_0044.jpg,train,cauliflower bacterial soft rot,1,0.990,False
+cauliflower_alternaria_leaf_spot_google_0091.jpg,train,cauliflower alternaria leaf spot,cauliflower_bacterial_soft_rot_Bing_0021.jpg,test,cauliflower bacterial soft rot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0097.jpg,train,cauliflower alternaria leaf spot,broccoli_ring_spot_Bing_0018.jpg,test,broccoli ring spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0230.jpg,train,cauliflower alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0148.jpg,test,cabbage alternaria leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0234.jpg,train,cauliflower alternaria leaf spot,cabbage_alternaria_leaf_spot_google_0206.jpg,test,cabbage alternaria leaf spot,0,1.000,False
+cauliflower_alternaria_leaf_spot_google_0259.jpg,train,cauliflower alternaria leaf spot,tomato_septoria_leaf_spot_google_0036.jpg,train,tomato septoria leaf spot,4,0.959,False
+cauliflower_bacterial_soft_rot_Bing_0001.jpg,train,cauliflower bacterial soft rot,cauliflower_bacterial_soft_rot_Bing_0036.jpg,train,cauliflower bacterial soft rot,1,0.998,True
+cauliflower_bacterial_soft_rot_Bing_0012.jpg,train,cauliflower bacterial soft rot,cauliflower_bacterial_soft_rot_Bing_0041.jpg,val,cauliflower bacterial soft rot,1,0.999,True
+cauliflower_bacterial_soft_rot_Bing_0044.jpg,train,cauliflower bacterial soft rot,cauliflower_bacterial_soft_rot_Bing_0021.jpg,test,cauliflower bacterial soft rot,1,0.990,True
+celery_early_blight_google_0109.jpg,train,celery early blight,tomato_septoria_leaf_spot_google_0039.jpg,train,tomato septoria leaf spot,0,1.000,False
+cherry_powdery_mildew_51.jpg,train,cherry powdery mildew,cherry_powdery_mildew_google_0024.jpg,train,cherry powdery mildew,0,0.997,True
+citrus_canker_169.jpg,train,citrus canker,citrus_canker_202.jpg,val,citrus canker,2,0.982,True
+citrus_canker_169.jpg,train,citrus canker,citrus_canker_233.jpg,train,citrus canker,3,0.969,True
+citrus_canker_169.jpg,train,citrus canker,citrus_canker_382.jpg,train,citrus canker,1,1.000,True
+citrus_canker_17.jpg,val,citrus canker,citrus_canker_60.jpg,test,citrus canker,5,0.935,True
+citrus_canker_18.jpg,train,citrus canker,citrus_canker_201.jpg,train,citrus canker,4,0.905,True
+citrus_canker_202.jpg,val,citrus canker,citrus_canker_233.jpg,train,citrus canker,5,0.935,True
+citrus_canker_202.jpg,val,citrus canker,citrus_canker_382.jpg,train,citrus canker,3,0.981,True
+citrus_canker_225.jpg,train,citrus canker,citrus_canker_37.jpg,val,citrus canker,0,0.985,True
+citrus_canker_225.jpg,train,citrus canker,citrus_canker_google_0037.jpg,train,citrus canker,3,0.988,True
+citrus_canker_233.jpg,train,citrus canker,citrus_canker_382.jpg,train,citrus canker,4,0.970,True
+citrus_canker_252.jpg,train,citrus canker,citrus_canker_59.jpg,val,citrus canker,0,1.000,True
+citrus_canker_259.jpg,train,citrus canker,citrus_canker_33.jpg,train,citrus canker,0,0.996,True
+citrus_canker_279.jpg,train,citrus canker,citrus_canker_276.jpg,test,citrus canker,0,1.000,True
+citrus_canker_306.jpg,train,citrus canker,citrus_canker_308.jpg,train,citrus canker,0,1.000,True
+citrus_canker_312.jpg,train,citrus canker,citrus_canker_285.jpg,test,citrus canker,1,0.997,True
+citrus_canker_37.jpg,val,citrus canker,citrus_canker_google_0037.jpg,train,citrus canker,3,0.968,True
+citrus_canker_371.jpg,val,citrus canker,citrus_canker_412.jpg,train,citrus canker,0,1.000,True
+citrus_canker_399.jpg,train,citrus canker,citrus_canker_107.jpg,test,citrus canker,5,0.961,True
+citrus_canker_403.jpg,train,citrus canker,citrus_canker_44.jpg,train,citrus canker,1,0.962,True
+citrus_canker_441.jpg,val,citrus canker,citrus_canker_90.jpg,test,citrus canker,1,0.992,True
+coffee_berry_blotch_Bing_0000.jpg,train,coffee berry blotch,coffee_berry_blotch_Google_0016.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0004.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0064.jpg,train,coffee berry blotch,1,1.000,True
+coffee_berry_blotch_Bing_0005.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0045.jpg,train,coffee berry blotch,0,0.999,True
+coffee_berry_blotch_Bing_0008.jpg,train,coffee berry blotch,coffee_berry_blotch_Google_0026.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0008.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Google_0003.jpg,test,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0009.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0036.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0009.jpg,train,coffee berry blotch,coffee_berry_blotch_Google_0010.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0016.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0046.jpg,train,coffee berry blotch,0,0.999,True
+coffee_berry_blotch_Bing_0020.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0009.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0020.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0117.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0025.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0008.jpg,val,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0025.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Google_0011.jpg,train,coffee brown eye spot,0,0.999,False
+coffee_berry_blotch_Bing_0026.jpg,val,coffee berry blotch,coffee_berry_blotch_Bing_0072.jpg,train,coffee berry blotch,1,1.000,True
+coffee_berry_blotch_Bing_0026.jpg,val,coffee berry blotch,coffee_berry_blotch_Bing_0123.jpg,train,coffee berry blotch,1,1.000,True
+coffee_berry_blotch_Bing_0028.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0118.jpg,val,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0036.jpg,train,coffee berry blotch,coffee_berry_blotch_Google_0010.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0038.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0010.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0043.jpg,train,coffee berry blotch,coffee_berry_blotch_Google_0030.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0047.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0125.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0047.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0002.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0052.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0127.jpg,val,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0052.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0180.jpg,val,coffee berry blotch,1,0.999,True
+coffee_berry_blotch_Bing_0052.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0000.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0054.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0077.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0054.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0111.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0056.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0090.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0057.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0006.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0057.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0036.jpg,test,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0072.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0123.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0074.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0037.jpg,test,coffee berry blotch,1,1.000,True
+coffee_berry_blotch_Bing_0074.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0140.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0077.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0111.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0087.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0122.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0089.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0058.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0125.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0002.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0126.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0099.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0127.jpg,val,coffee berry blotch,coffee_berry_blotch_Bing_0180.jpg,val,coffee berry blotch,1,0.999,True
+coffee_berry_blotch_Bing_0127.jpg,val,coffee berry blotch,coffee_brown_eye_spot_Bing_0000.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0129.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Bing_0010.jpg,train,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0154.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0176.jpg,train,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Bing_0180.jpg,val,coffee berry blotch,coffee_brown_eye_spot_Bing_0000.jpg,train,coffee brown eye spot,1,0.999,False
+coffee_berry_blotch_Google_0021.jpg,train,coffee berry blotch,coffee_berry_blotch_Bing_0049.jpg,test,coffee berry blotch,0,1.000,True
+coffee_berry_blotch_Google_0026.jpg,train,coffee berry blotch,coffee_brown_eye_spot_Google_0003.jpg,test,coffee brown eye spot,0,1.000,False
+coffee_brown_eye_spot_Bing_0008.jpg,val,coffee brown eye spot,coffee_brown_eye_spot_Google_0011.jpg,train,coffee brown eye spot,0,0.999,True
+coffee_brown_eye_spot_Bing_0009.jpg,train,coffee brown eye spot,coffee_berry_blotch_Bing_0117.jpg,test,coffee berry blotch,0,1.000,False
+coffee_brown_eye_spot_Google_0034.jpg,train,coffee brown eye spot,coffee_brown_eye_spot_Bing_0006.jpg,test,coffee brown eye spot,0,1.000,True
+coffee_leaf_rust_11.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0067.jpg,train,coffee leaf rust,5,0.943,True
+coffee_leaf_rust_13.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0093.jpg,train,coffee leaf rust,1,0.997,True
+coffee_leaf_rust_24.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0012.jpg,train,coffee leaf rust,0,0.998,True
+coffee_leaf_rust_26.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0040.jpg,train,coffee leaf rust,1,1.000,True
+coffee_leaf_rust_5.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0009.jpg,train,coffee leaf rust,0,1.000,True
+coffee_leaf_rust_59.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0130.jpg,test,coffee leaf rust,0,0.999,True
+coffee_leaf_rust_9.jpg,val,coffee leaf rust,coffee_leaf_rust_google_0048.jpg,test,coffee leaf rust,0,0.996,True
+coffee_leaf_rust_google_0136.jpg,train,coffee leaf rust,coffee_leaf_rust_google_0125.jpg,test,coffee leaf rust,0,0.998,True
+corn_northern_leaf_blight_3.jpg,train,corn northern leaf blight,corn_northern_leaf_blight_56.jpg,train,corn northern leaf blight,3,0.907,True
+corn_northern_leaf_blight_google_0003.jpg,val,corn northern leaf blight,corn_northern_leaf_blight_google_0163.jpg,train,corn northern leaf blight,3,0.901,True
+cucumber_angular_leaf_spot_191.jpg,train,cucumber angular leaf spot,cucumber_angular_leaf_spot_43.jpg,train,cucumber angular leaf spot,1,0.999,True
+cucumber_angular_leaf_spot_210.jpg,val,cucumber angular leaf spot,cucumber_angular_leaf_spot_64.jpg,train,cucumber angular leaf spot,3,0.995,True
+cucumber_angular_leaf_spot_247.jpg,val,cucumber angular leaf spot,cucumber_angular_leaf_spot_175.jpg,test,cucumber angular leaf spot,1,1.000,True
+cucumber_bacterial_wilt_18.jpg,train,cucumber bacterial wilt,cucumber_bacterial_wilt_180.jpg,train,cucumber bacterial wilt,4,0.973,True
+cucumber_bacterial_wilt_google_0004.jpg,train,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0048.jpg,train,zucchini bacterial wilt,0,1.000,False
+cucumber_bacterial_wilt_google_0006.jpg,train,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0066.jpg,val,zucchini bacterial wilt,2,1.000,False
+cucumber_bacterial_wilt_google_0021.jpg,train,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0110.jpg,train,zucchini bacterial wilt,0,1.000,False
+cucumber_bacterial_wilt_google_0044.jpg,train,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0001.jpg,train,zucchini bacterial wilt,3,0.996,False
+cucumber_powdery_mildew_133.jpg,val,cucumber powdery mildew,cucumber_powdery_mildew_50.jpg,train,cucumber powdery mildew,3,0.982,True
+cucumber_powdery_mildew_134.jpg,train,cucumber powdery mildew,cucumber_powdery_mildew_42.jpg,train,cucumber powdery mildew,1,0.997,True
+cucumber_powdery_mildew_141.jpg,train,cucumber powdery mildew,cucumber_powdery_mildew_67.jpg,train,cucumber powdery mildew,0,0.998,True
+cucumber_powdery_mildew_145.jpg,train,cucumber powdery mildew,cucumber_powdery_mildew_26.jpg,test,cucumber powdery mildew,0,0.996,True
+cucumber_powdery_mildew_151.jpg,train,cucumber powdery mildew,cucumber_powdery_mildew_8.jpg,train,cucumber powdery mildew,0,0.999,True
+cucumber_powdery_mildew_6.jpg,train,cucumber powdery mildew,squash_powdery_mildew_178.jpg,train,squash powdery mildew,5,0.971,False
+cucumber_powdery_mildew_google_0002.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0007.jpg,train,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0022.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0329.jpg,train,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0036.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0191.jpg,test,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0036.jpg,train,cucumber powdery mildew,zucchini_powdery_mildew_Google_0045.jpg,test,zucchini powdery mildew,1,1.000,False
+cucumber_powdery_mildew_google_0046.jpg,val,cucumber powdery mildew,squash_powdery_mildew_google_0009.jpg,train,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0056.jpg,val,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0135.jpg,train,zucchini powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0060.jpg,train,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0329.jpg,train,zucchini powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0061.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0365.jpg,train,squash powdery mildew,2,0.985,False
+cucumber_powdery_mildew_google_0088.jpg,val,cucumber powdery mildew,squash_powdery_mildew_google_0312.jpg,train,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0146.jpg,train,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0000.jpg,train,zucchini powdery mildew,0,0.998,False
+cucumber_powdery_mildew_google_0146.jpg,train,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0073.jpg,train,zucchini powdery mildew,2,0.996,False
+cucumber_powdery_mildew_google_0164.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0094.jpg,train,squash powdery mildew,0,1.000,False
+cucumber_powdery_mildew_google_0181.jpg,train,cucumber powdery mildew,squash_powdery_mildew_google_0176.jpg,train,squash powdery mildew,0,1.000,False
+eggplant_cercospora_leaf_spot_google_0053.jpg,train,eggplant cercospora leaf spot,tomato_septoria_leaf_spot_google_0007.jpg,train,tomato septoria leaf spot,0,1.000,False
+eggplant_cercospora_leaf_spot_google_0071.jpg,train,eggplant cercospora leaf spot,tomato_early_blight_google_0322.jpg,train,tomato early blight,1,1.000,False
+eggplant_cercospora_leaf_spot_google_0071.jpg,train,eggplant cercospora leaf spot,tomato_septoria_leaf_spot_google_0001.jpg,train,tomato septoria leaf spot,1,1.000,False
+eggplant_phomopsis_fruit_rot_Bing_0004.jpg,val,eggplant phomopsis fruit rot,eggplant_phomopsis_fruit_rot_Bing_0054.jpg,train,eggplant phomopsis fruit rot,1,1.000,True
+eggplant_phomopsis_fruit_rot_Bing_0004.jpg,val,eggplant phomopsis fruit rot,eggplant_phomopsis_fruit_rot_Google_0002.jpg,train,eggplant phomopsis fruit rot,1,1.000,True
+eggplant_phomopsis_fruit_rot_Bing_0009.jpg,train,eggplant phomopsis fruit rot,eggplant_phomopsis_fruit_rot_Google_0031.jpg,train,eggplant phomopsis fruit rot,0,1.000,True
+eggplant_phomopsis_fruit_rot_Bing_0054.jpg,train,eggplant phomopsis fruit rot,eggplant_phomopsis_fruit_rot_Google_0002.jpg,train,eggplant phomopsis fruit rot,0,1.000,True
+eggplant_phomopsis_fruit_rot_Google_0009.jpg,train,eggplant phomopsis fruit rot,eggplant_phytophthora_blight_Google_0018.jpg,val,eggplant phytophthora blight,0,1.000,False
+eggplant_phytophthora_blight_Bing_0005.jpg,val,eggplant phytophthora blight,eggplant_phomopsis_fruit_rot_Bing_0022.jpg,test,eggplant phomopsis fruit rot,0,1.000,False
+garlic_leaf_blight_145.jpg,train,garlic leaf blight,garlic_leaf_blight_140.jpg,test,garlic leaf blight,0,0.995,True
+garlic_leaf_blight_google_0010.jpg,train,garlic leaf blight,celery_anthracnose_google_0035.jpg,test,celery anthracnose,0,1.000,False
+garlic_rust_2.jpg,train,garlic rust,garlic_rust_35.jpg,train,garlic rust,6,0.919,True
+garlic_rust_74.jpg,train,garlic rust,wheat_stripe_rust_Baidu_0024.jpg,val,wheat stripe rust,1,0.999,False
+garlic_rust_google_0090.jpg,train,garlic rust,wheat_leaf_rust_Bing_0051.jpg,train,wheat leaf rust,0,1.000,False
+garlic_rust_google_0090.jpg,train,garlic rust,wheat_leaf_rust_Google_0263.jpg,train,wheat leaf rust,0,1.000,False
+ginger_sheath_blight_170.jpg,train,ginger sheath blight,rice_sheath_blight_138.jpg,train,rice sheath blight,0,1.000,False
+ginger_sheath_blight_26.jpg,train,ginger sheath blight,rice_sheath_blight_52.jpg,test,rice sheath blight,0,1.000,False
+ginger_sheath_blight_39.jpg,train,ginger sheath blight,rice_sheath_blight_48.jpg,train,rice sheath blight,0,1.000,False
+ginger_sheath_blight_google_0015.jpg,train,ginger sheath blight,rice_sheath_blight_google_0007.jpg,train,rice sheath blight,0,1.000,False
+ginger_sheath_blight_google_0020.jpg,train,ginger sheath blight,rice_sheath_blight_google_0000.jpg,test,rice sheath blight,0,0.999,False
+grape_black_rot_40.jpg,train,grape black rot,grape_black_rot_google_0010.jpg,train,grape black rot,1,0.988,True
+grape_black_rot_9.jpg,train,grape black rot,grape_black_rot_google_0320.jpg,test,grape black rot,5,0.951,True
+grape_downy_mildew_1.jpg,train,grape downy mildew,grape_downy_mildew_274.jpg,train,grape downy mildew,2,0.997,True
+grape_downy_mildew_102.jpg,train,grape downy mildew,grape_downy_mildew_216.jpg,train,grape downy mildew,0,1.000,True
+grape_downy_mildew_12.jpg,train,grape downy mildew,grape_downy_mildew_225.jpg,train,grape downy mildew,0,0.986,True
+grape_downy_mildew_122.jpg,train,grape downy mildew,grape_downy_mildew_241.jpg,test,grape downy mildew,0,1.000,True
+grape_downy_mildew_17.jpg,train,grape downy mildew,grape_downy_mildew_220.jpg,val,grape downy mildew,0,0.992,True
+grape_downy_mildew_193.jpg,train,grape downy mildew,grape_downy_mildew_64.jpg,test,grape downy mildew,3,0.972,True
+grape_downy_mildew_194.jpg,val,grape downy mildew,grape_downy_mildew_86.jpg,train,grape downy mildew,0,0.975,True
+grape_downy_mildew_27.jpg,train,grape downy mildew,grape_downy_mildew_272.jpg,test,grape downy mildew,0,0.991,True
+grape_downy_mildew_79.jpg,train,grape downy mildew,grape_leaf_spot_1.jpg,train,grape leaf spot,0,1.000,False
+grape_downy_mildew_google_0079.jpg,train,grape downy mildew,grape_leaf_spot_157.jpg,test,grape leaf spot,0,1.000,False
+grape_leaf_spot_138.jpg,train,grape leaf spot,grape_leaf_spot_9.jpg,test,grape leaf spot,1,0.999,True
+grape_leaf_spot_144.jpg,train,grape leaf spot,grape_leaf_spot_38.jpg,val,grape leaf spot,0,1.000,True
+grape_leaf_spot_198.jpg,train,grape leaf spot,grape_leaf_spot_168.jpg,test,grape leaf spot,0,1.000,True
+grape_leaf_spot_205.jpg,train,grape leaf spot,grape_leaf_spot_41.jpg,train,grape leaf spot,0,0.999,True
+grape_leaf_spot_google_0030.jpg,val,grape leaf spot,tomato_early_blight_google_0223.jpg,train,tomato early blight,0,1.000,False
+grape_leaf_spot_google_0036.jpg,val,grape leaf spot,eggplant_cercospora_leaf_spot_google_0030.jpg,test,eggplant cercospora leaf spot,0,1.000,False
+grape_leaf_spot_google_0036.jpg,val,grape leaf spot,tomato_bacterial_leaf_spot_google_0087.jpg,test,tomato bacterial leaf spot,0,1.000,False
+grape_leaf_spot_google_0060.jpg,train,grape leaf spot,potato_early_blight_google_0071.jpg,train,potato early blight,0,1.000,False
+grape_leaf_spot_google_0070.jpg,train,grape leaf spot,maple_tar_spot_google_0067.jpg,train,maple tar spot,0,1.000,False
+peach_anthracnose_Bing_0001.jpg,train,peach anthracnose,peach_anthracnose_Google_0001.jpg,train,peach anthracnose,2,0.934,True
+peach_brown_rot_Bing_0004.jpg,train,peach brown rot,peach_brown_rot_Bing_0040.jpg,test,peach brown rot,0,0.998,True
+peach_brown_rot_Bing_0006.jpg,train,peach brown rot,peach_brown_rot_Bing_0266.jpg,train,peach brown rot,0,1.000,True
+peach_brown_rot_Bing_0028.jpg,train,peach brown rot,peach_brown_rot_Bing_0128.jpg,train,peach brown rot,1,0.998,True
+peach_brown_rot_Bing_0029.jpg,train,peach brown rot,peach_brown_rot_Google_0128.jpg,train,peach brown rot,0,1.000,True
+peach_brown_rot_Bing_0055.jpg,train,peach brown rot,peach_brown_rot_Google_0103.jpg,train,peach brown rot,2,0.989,True
+peach_brown_rot_Bing_0070.jpg,train,peach brown rot,peach_brown_rot_Google_0110.jpg,train,peach brown rot,0,1.000,True
+peach_brown_rot_Bing_0072.jpg,val,peach brown rot,peach_brown_rot_Bing_0136.jpg,train,peach brown rot,6,0.961,True
+peach_brown_rot_Bing_0076.jpg,val,peach brown rot,peach_brown_rot_Bing_0269.jpg,test,peach brown rot,0,1.000,True
+peach_brown_rot_Bing_0093.jpg,train,peach brown rot,plum_brown_rot_Bing_0060.jpg,train,plum brown rot,0,1.000,False
+peach_brown_rot_Bing_0175.jpg,train,peach brown rot,peach_brown_rot_Bing_0141.jpg,test,peach brown rot,0,0.989,True
+peach_brown_rot_Bing_0196.jpg,train,peach brown rot,peach_brown_rot_Bing_0237.jpg,train,peach brown rot,1,1.000,True
+peach_brown_rot_Bing_0232.jpg,train,peach brown rot,peach_brown_rot_Google_0392.jpg,train,peach brown rot,0,1.000,True
+peach_brown_rot_Bing_0341.jpg,train,peach brown rot,peach_brown_rot_Bing_0000.jpg,test,peach brown rot,3,0.920,True
+peach_brown_rot_Google_0198.jpg,val,peach brown rot,plum_brown_rot_Google_0108.jpg,train,plum brown rot,0,1.000,False
+peach_brown_rot_Google_0260.jpg,train,peach brown rot,plum_brown_rot_Bing_0079.jpg,test,plum brown rot,0,1.000,False
+peach_scab_Bing_0003.jpg,train,peach scab,peach_scab_Google_0004.jpg,train,peach scab,0,1.000,True
+peach_scab_Bing_0004.jpg,train,peach scab,peach_scab_Bing_0147.jpg,val,peach scab,2,1.000,True
+peach_scab_Bing_0004.jpg,train,peach scab,peach_scab_Bing_0083.jpg,test,peach scab,1,1.000,True
+peach_scab_Bing_0006.jpg,train,peach scab,peach_scab_Bing_0036.jpg,train,peach scab,0,0.999,True
+peach_scab_Bing_0016.jpg,val,peach scab,peach_scab_Bing_0054.jpg,test,peach scab,2,0.998,True
+peach_scab_Bing_0026.jpg,train,peach scab,peach_scab_Bing_0046.jpg,test,peach scab,0,1.000,True
+peach_scab_Bing_0062.jpg,train,peach scab,peach_scab_Bing_0143.jpg,train,peach scab,4,0.915,True
+peach_scab_Bing_0072.jpg,train,peach scab,peach_scab_Bing_0246.jpg,train,peach scab,1,0.997,True
+peach_scab_Bing_0147.jpg,val,peach scab,peach_scab_Bing_0083.jpg,test,peach scab,1,1.000,True
+peach_scab_Bing_0253.jpg,train,peach scab,peach_scab_Bing_0223.jpg,test,peach scab,0,1.000,True
+plum_brown_rot_Bing_0002.jpg,train,plum brown rot,plum_brown_rot_Bing_0070.jpg,train,plum brown rot,1,0.999,True
+plum_brown_rot_Bing_0002.jpg,train,plum brown rot,plum_brown_rot_Google_0013.jpg,train,plum brown rot,0,1.000,True
+plum_brown_rot_Bing_0009.jpg,train,plum brown rot,plum_brown_rot_Bing_0042.jpg,train,plum brown rot,0,1.000,True
+plum_brown_rot_Bing_0016.jpg,train,plum brown rot,plum_brown_rot_Google_0050.jpg,train,plum brown rot,0,1.000,True
+plum_brown_rot_Bing_0049.jpg,train,plum brown rot,plum_brown_rot_Bing_0072.jpg,train,plum brown rot,0,1.000,True
+plum_brown_rot_Bing_0049.jpg,train,plum brown rot,plum_brown_rot_Google_0201.jpg,val,plum brown rot,0,0.999,True
+plum_brown_rot_Bing_0070.jpg,train,plum brown rot,plum_brown_rot_Google_0013.jpg,train,plum brown rot,1,1.000,True
+plum_brown_rot_Bing_0072.jpg,train,plum brown rot,plum_brown_rot_Google_0201.jpg,val,plum brown rot,0,0.999,True
+plum_brown_rot_Bing_0081.jpg,train,plum brown rot,plum_brown_rot_Bing_0000.jpg,test,plum brown rot,2,1.000,True
+plum_pox_virus_Bing_0074.jpg,train,plum pox virus,plum_pox_virus_Google_0040.jpg,test,plum pox virus,0,1.000,True
+plum_rust_Bing_0012.jpg,val,plum rust,plum_rust_Bing_0036.jpg,test,plum rust,1,1.000,True
+potato_early_blight_100.jpg,train,potato early blight,potato_early_blight_31.jpg,train,potato early blight,0,1.000,True
+potato_early_blight_21.jpg,train,potato early blight,potato_early_blight_23.jpg,train,potato early blight,5,0.920,True
+potato_early_blight_41.jpg,val,potato early blight,tomato_early_blight_246.jpg,train,tomato early blight,0,1.000,False
+potato_early_blight_55.jpg,train,potato early blight,potato_late_blight_10.jpg,train,potato late blight,0,1.000,False
+potato_early_blight_google_0005.jpg,train,potato early blight,tomato_early_blight_google_0044.jpg,train,tomato early blight,0,1.000,False
+potato_early_blight_google_0013.jpg,train,potato early blight,tomato_early_blight_google_0093.jpg,train,tomato early blight,2,0.998,False
+potato_early_blight_google_0048.jpg,val,potato early blight,tomato_early_blight_google_0076.jpg,train,tomato early blight,2,0.999,False
+potato_early_blight_google_0055.jpg,train,potato early blight,tomato_early_blight_google_0120.jpg,train,tomato early blight,0,1.000,False
+potato_early_blight_google_0079.jpg,train,potato early blight,tomato_early_blight_google_0267.jpg,test,tomato early blight,0,1.000,False
+potato_early_blight_google_0081.jpg,train,potato early blight,potato_early_blight_google_0018.jpg,test,potato early blight,6,0.923,True
+potato_early_blight_google_0100.jpg,val,potato early blight,tomato_early_blight_google_0041.jpg,test,tomato early blight,0,1.000,False
+potato_early_blight_google_0116.jpg,train,potato early blight,tomato_early_blight_google_0271.jpg,train,tomato early blight,0,1.000,False
+potato_early_blight_google_0200.jpg,train,potato early blight,tomato_early_blight_google_0343.jpg,train,tomato early blight,0,1.000,False
+potato_early_blight_google_0284.jpg,train,potato early blight,potato_late_blight_google_0035.jpg,train,potato late blight,0,1.000,False
+potato_late_blight_3.jpg,train,potato late blight,potato_late_blight_google_0048.jpg,test,potato late blight,0,1.000,True
+raspberry_fire_blight_Bing_0000.jpg,val,raspberry fire blight,raspberry_fire_blight_Google_0002.jpg,train,raspberry fire blight,0,0.999,True
+raspberry_fire_blight_Bing_0000.jpg,val,raspberry fire blight,raspberry_fire_blight_Bing_0041.jpg,test,raspberry fire blight,0,1.000,True
+raspberry_fire_blight_Bing_0001.jpg,train,raspberry fire blight,raspberry_fire_blight_Google_0003.jpg,train,raspberry fire blight,0,1.000,True
+raspberry_fire_blight_Bing_0063.jpg,val,raspberry fire blight,raspberry_fire_blight_Google_0005.jpg,test,raspberry fire blight,0,1.000,True
+raspberry_fire_blight_Google_0002.jpg,train,raspberry fire blight,raspberry_fire_blight_Bing_0041.jpg,test,raspberry fire blight,0,0.999,True
+raspberry_gray_mold_Bing_0013.jpg,train,raspberry gray mold,raspberry_gray_mold_Bing_0035.jpg,val,raspberry gray mold,1,1.000,True
+raspberry_gray_mold_Bing_0040.jpg,train,raspberry gray mold,raspberry_gray_mold_Google_0000.jpg,train,raspberry gray mold,0,1.000,True
+raspberry_yellow_rust_Google_0013.jpg,train,raspberry yellow rust,raspberry_yellow_rust_Bing_0010.jpg,test,raspberry yellow rust,0,1.000,True
+raspberry_yellow_rust_Google_0014.jpg,train,raspberry yellow rust,raspberry_yellow_rust_Bing_0101.jpg,test,raspberry yellow rust,3,0.995,True
+rice_blast_145.jpg,train,rice blast,rice_blast_68.jpg,train,rice blast,0,0.958,True
+rice_blast_50.jpg,train,rice blast,rice_blast_151.jpg,test,rice blast,2,0.947,True
+rice_sheath_blight_143.jpg,train,rice sheath blight,ginger_sheath_blight_161.jpg,test,ginger sheath blight,1,1.000,False
+rice_sheath_blight_20.jpg,train,rice sheath blight,ginger_sheath_blight_30.jpg,test,ginger sheath blight,0,1.000,False
+rice_sheath_blight_37.jpg,train,rice sheath blight,ginger_sheath_blight_13.jpg,test,ginger sheath blight,0,0.999,False
+rice_sheath_blight_96.jpg,train,rice sheath blight,ginger_sheath_blight_89.jpg,test,ginger sheath blight,3,0.981,False
+rice_sheath_blight_google_0028.jpg,train,rice sheath blight,ginger_sheath_blight_google_0007.jpg,test,ginger sheath blight,0,1.000,False
+soybean_bacterial_blight_Baidu_0033.jpg,train,soybean bacterial blight,soybean_rust_Bing_0022.jpg,test,soybean rust,4,0.965,False
+soybean_bacterial_blight_Bing_0000.jpg,train,soybean bacterial blight,soybean_brown_spot_Bing_0051.jpg,train,soybean brown spot,0,1.000,False
+soybean_bacterial_blight_Bing_0006.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0088.jpg,train,soybean bacterial blight,0,1.000,True
+soybean_bacterial_blight_Bing_0010.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0063.jpg,train,soybean bacterial blight,0,1.000,True
+soybean_bacterial_blight_Bing_0017.jpg,val,soybean bacterial blight,soybean_bacterial_blight_Bing_0106.jpg,val,soybean bacterial blight,0,1.000,True
+soybean_bacterial_blight_Bing_0031.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0099.jpg,train,soybean bacterial blight,0,1.000,True
+soybean_bacterial_blight_Bing_0056.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0172.jpg,test,soybean bacterial blight,0,0.999,True
+soybean_bacterial_blight_Bing_0060.jpg,train,soybean bacterial blight,tomato_bacterial_leaf_spot_google_0324.jpg,train,tomato bacterial leaf spot,1,0.999,False
+soybean_bacterial_blight_Bing_0103.jpg,train,soybean bacterial blight,soybean_brown_spot_Bing_0049.jpg,train,soybean brown spot,0,1.000,False
+soybean_bacterial_blight_Bing_0119.jpg,val,soybean bacterial blight,soybean_brown_spot_Bing_0041.jpg,train,soybean brown spot,0,1.000,False
+soybean_bacterial_blight_Bing_0140.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0151.jpg,train,soybean bacterial blight,0,0.999,True
+soybean_bacterial_blight_Bing_0166.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0055.jpg,test,soybean bacterial blight,1,1.000,True
+soybean_bacterial_blight_Google_0022.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0066.jpg,test,soybean bacterial blight,0,1.000,True
+soybean_bacterial_blight_Google_0242.jpg,train,soybean bacterial blight,soybean_bacterial_blight_Bing_0049.jpg,test,soybean bacterial blight,0,1.000,True
+soybean_brown_spot_Baidu_0031.jpg,train,soybean brown spot,soybean_frog_eye_leaf_spot_Baidu_0012.jpg,test,soybean frog eye leaf spot,0,1.000,False
+soybean_brown_spot_Bing_0014.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0065.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0014.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0317.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0021.jpg,val,soybean brown spot,soybean_brown_spot_Bing_0090.jpg,test,soybean brown spot,0,0.997,True
+soybean_brown_spot_Bing_0042.jpg,val,soybean brown spot,soybean_brown_spot_Bing_0025.jpg,test,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0046.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0070.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0046.jpg,train,soybean brown spot,soybean_bacterial_blight_Bing_0105.jpg,test,soybean bacterial blight,0,1.000,False
+soybean_brown_spot_Bing_0065.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0317.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0070.jpg,train,soybean brown spot,soybean_bacterial_blight_Bing_0105.jpg,test,soybean bacterial blight,0,1.000,False
+soybean_brown_spot_Bing_0129.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0161.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0132.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0160.jpg,train,soybean brown spot,0,1.000,True
+soybean_brown_spot_Bing_0241.jpg,train,soybean brown spot,soybean_brown_spot_Bing_0261.jpg,train,soybean brown spot,0,1.000,True
+soybean_downy_mildew_Bing_0006.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0007.jpg,train,soybean downy mildew,1,0.980,True
+soybean_downy_mildew_Bing_0006.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0045.jpg,test,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0013.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0025.jpg,train,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0015.jpg,val,soybean downy mildew,soybean_downy_mildew_Bing_0037.jpg,train,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Bing_0020.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0023.jpg,train,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0022.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0036.jpg,train,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Bing_0032.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0080.jpg,train,soybean downy mildew,0,0.999,True
+soybean_downy_mildew_Bing_0033.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0045.jpg,train,soybean downy mildew,0,0.999,True
+soybean_downy_mildew_Bing_0059.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0071.jpg,train,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Bing_0059.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0090.jpg,train,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Bing_0059.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0127.jpg,val,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Bing_0065.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0019.jpg,val,soybean downy mildew,1,0.979,True
+soybean_downy_mildew_Bing_0071.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0090.jpg,train,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0071.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0127.jpg,val,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0076.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0061.jpg,test,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Bing_0151.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0023.jpg,test,soybean downy mildew,1,1.000,True
+soybean_downy_mildew_Google_0007.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0045.jpg,test,soybean downy mildew,1,0.980,True
+soybean_downy_mildew_Google_0029.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0038.jpg,test,soybean downy mildew,4,1.000,True
+soybean_downy_mildew_Google_0090.jpg,train,soybean downy mildew,soybean_downy_mildew_Google_0127.jpg,val,soybean downy mildew,0,1.000,True
+soybean_downy_mildew_Google_0114.jpg,train,soybean downy mildew,soybean_downy_mildew_Bing_0078.jpg,test,soybean downy mildew,3,0.910,True
+soybean_frog_eye_leaf_spot_Bing_0018.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0004.jpg,val,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0018.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0054.jpg,val,soybean frog eye leaf spot,3,0.994,True
+soybean_frog_eye_leaf_spot_Bing_0019.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0165.jpg,train,soybean frog eye leaf spot,2,0.999,True
+soybean_frog_eye_leaf_spot_Bing_0022.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0079.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0023.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0139.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0024.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0095.jpg,test,soybean frog eye leaf spot,2,0.999,True
+soybean_frog_eye_leaf_spot_Bing_0031.jpg,val,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0186.jpg,train,soybean frog eye leaf spot,0,0.983,True
+soybean_frog_eye_leaf_spot_Bing_0031.jpg,val,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0057.jpg,test,soybean frog eye leaf spot,1,0.984,True
+soybean_frog_eye_leaf_spot_Bing_0039.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0004.jpg,test,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0039.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0155.jpg,test,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0044.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0355.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0046.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0018.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0051.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0146.jpg,train,soybean frog eye leaf spot,1,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0061.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0159.jpg,train,soybean frog eye leaf spot,1,0.997,True
+soybean_frog_eye_leaf_spot_Bing_0063.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0031.jpg,train,soybean frog eye leaf spot,1,0.997,True
+soybean_frog_eye_leaf_spot_Bing_0078.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0073.jpg,train,soybean frog eye leaf spot,2,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0091.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0149.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0093.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0284.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0098.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0166.jpg,train,soybean frog eye leaf spot,4,0.946,True
+soybean_frog_eye_leaf_spot_Bing_0106.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0151.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0135.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0056.jpg,test,soybean frog eye leaf spot,2,0.999,True
+soybean_frog_eye_leaf_spot_Bing_0138.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0048.jpg,test,soybean frog eye leaf spot,0,0.999,True
+soybean_frog_eye_leaf_spot_Bing_0144.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0064.jpg,train,soybean frog eye leaf spot,0,0.999,True
+soybean_frog_eye_leaf_spot_Bing_0172.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0327.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0178.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0015.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0181.jpg,train,soybean frog eye leaf spot,tobacco_frogeye_leaf_spot_Bing_0037.jpg,train,tobacco frogeye leaf spot,1,0.996,False
+soybean_frog_eye_leaf_spot_Bing_0181.jpg,train,soybean frog eye leaf spot,tobacco_frogeye_leaf_spot_Bing_0000.jpg,test,tobacco frogeye leaf spot,0,1.000,False
+soybean_frog_eye_leaf_spot_Bing_0184.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0213.jpg,train,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0186.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0057.jpg,test,soybean frog eye leaf spot,1,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0217.jpg,train,soybean frog eye leaf spot,tobacco_frogeye_leaf_spot_Bing_0002.jpg,test,tobacco frogeye leaf spot,0,1.000,False
+soybean_frog_eye_leaf_spot_Google_0004.jpg,val,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0054.jpg,val,soybean frog eye leaf spot,3,0.994,True
+soybean_frog_eye_leaf_spot_Google_0135.jpg,val,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0012.jpg,test,soybean frog eye leaf spot,6,0.932,True
+soybean_frog_eye_leaf_spot_Google_0218.jpg,train,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0089.jpg,test,soybean frog eye leaf spot,0,1.000,True
+soybean_mosaic_Bing_0015.jpg,train,soybean mosaic,soybean_mosaic_Bing_0044.jpg,train,soybean mosaic,0,1.000,True
+soybean_mosaic_Bing_0070.jpg,val,soybean mosaic,soybean_mosaic_Google_0090.jpg,train,soybean mosaic,0,1.000,True
+soybean_mosaic_Bing_0102.jpg,train,soybean mosaic,soybean_mosaic_Bing_0219.jpg,train,soybean mosaic,1,1.000,True
+soybean_mosaic_Bing_0140.jpg,train,soybean mosaic,soybean_mosaic_Bing_0112.jpg,test,soybean mosaic,2,0.997,True
+soybean_mosaic_Bing_0182.jpg,train,soybean mosaic,soybean_mosaic_Bing_0217.jpg,val,soybean mosaic,1,0.964,True
+soybean_mosaic_Bing_0226.jpg,val,soybean mosaic,soybean_mosaic_Bing_0062.jpg,test,soybean mosaic,1,1.000,True
+soybean_rust_Bing_0014.jpg,train,soybean rust,soybean_rust_Bing_0074.jpg,test,soybean rust,0,1.000,True
+soybean_rust_Bing_0023.jpg,val,soybean rust,soybean_rust_Bing_0055.jpg,test,soybean rust,2,0.999,True
+soybean_rust_Bing_0053.jpg,train,soybean rust,soybean_rust_Bing_0032.jpg,test,soybean rust,0,1.000,True
+soybean_rust_Bing_0068.jpg,train,soybean rust,soybean_rust_Bing_0081.jpg,train,soybean rust,0,1.000,True
+soybean_rust_Bing_0098.jpg,train,soybean rust,soybean_rust_Google_0010.jpg,train,soybean rust,0,1.000,True
+soybean_rust_Bing_0115.jpg,train,soybean rust,soybean_rust_Bing_0255.jpg,val,soybean rust,2,0.999,True
+soybean_rust_Bing_0155.jpg,train,soybean rust,soybean_rust_Google_0177.jpg,train,soybean rust,6,0.982,True
+squash_powdery_mildew_24.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0233.jpg,test,zucchini powdery mildew,0,0.996,False
+squash_powdery_mildew_google_0008.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0330.jpg,val,zucchini powdery mildew,1,1.000,False
+squash_powdery_mildew_google_0008.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0289.jpg,test,zucchini powdery mildew,1,1.000,False
+squash_powdery_mildew_google_0014.jpg,val,squash powdery mildew,zucchini_powdery_mildew_Google_0123.jpg,val,zucchini powdery mildew,0,1.000,False
+squash_powdery_mildew_google_0028.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0343.jpg,train,zucchini powdery mildew,0,1.000,False
+squash_powdery_mildew_google_0039.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Google_0080.jpg,val,zucchini powdery mildew,0,1.000,False
+squash_powdery_mildew_google_0059.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0112.jpg,train,zucchini powdery mildew,1,0.997,False
+squash_powdery_mildew_google_0059.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0143.jpg,train,zucchini powdery mildew,1,0.997,False
+squash_powdery_mildew_google_0066.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0054.jpg,test,zucchini powdery mildew,0,1.000,False
+squash_powdery_mildew_google_0192.jpg,train,squash powdery mildew,cucumber_powdery_mildew_google_0026.jpg,test,cucumber powdery mildew,0,1.000,False
+squash_powdery_mildew_google_0285.jpg,train,squash powdery mildew,zucchini_powdery_mildew_Bing_0084.jpg,train,zucchini powdery mildew,1,1.000,False
+squash_powdery_mildew_google_0286.jpg,val,squash powdery mildew,cucumber_powdery_mildew_google_0001.jpg,test,cucumber powdery mildew,0,1.000,False
+tobacco_blue_mold_Bing_0034.jpg,train,tobacco blue mold,tobacco_blue_mold_Bing_0066.jpg,train,tobacco blue mold,0,1.000,True
+tobacco_blue_mold_Bing_0100.jpg,train,tobacco blue mold,tobacco_frogeye_leaf_spot_Google_0032.jpg,train,tobacco frogeye leaf spot,0,0.998,False
+tobacco_blue_mold_Bing_0100.jpg,train,tobacco blue mold,tobacco_brown_spot_Google_0029.jpg,test,tobacco brown spot,0,0.998,False
+tobacco_blue_mold_Bing_0119.jpg,train,tobacco blue mold,tobacco_blue_mold_Google_0103.jpg,train,tobacco blue mold,0,1.000,True
+tobacco_blue_mold_Bing_0141.jpg,val,tobacco blue mold,tobacco_blue_mold_Google_0008.jpg,test,tobacco blue mold,1,0.999,True
+tobacco_blue_mold_Google_0046.jpg,train,tobacco blue mold,tobacco_blue_mold_Bing_0107.jpg,test,tobacco blue mold,0,1.000,True
+tobacco_blue_mold_Google_0046.jpg,train,tobacco blue mold,tobacco_brown_spot_Bing_0159.jpg,test,tobacco brown spot,0,1.000,False
+tobacco_blue_mold_Google_0051.jpg,train,tobacco blue mold,tobacco_blue_mold_Bing_0127.jpg,test,tobacco blue mold,0,1.000,True
+tobacco_brown_spot_Bing_0000.jpg,val,tobacco brown spot,tobacco_brown_spot_Bing_0043.jpg,train,tobacco brown spot,0,1.000,True
+tobacco_brown_spot_Bing_0000.jpg,val,tobacco brown spot,tobacco_frogeye_leaf_spot_Bing_0024.jpg,train,tobacco frogeye leaf spot,0,1.000,False
+tobacco_brown_spot_Bing_0005.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0095.jpg,train,tobacco brown spot,3,0.961,True
+tobacco_brown_spot_Bing_0005.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0122.jpg,test,tobacco brown spot,2,0.966,True
+tobacco_brown_spot_Bing_0007.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0035.jpg,train,tobacco brown spot,0,1.000,True
+tobacco_brown_spot_Bing_0009.jpg,train,tobacco brown spot,tobacco_frogeye_leaf_spot_Bing_0008.jpg,val,tobacco frogeye leaf spot,0,1.000,False
+tobacco_brown_spot_Bing_0025.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0059.jpg,train,tobacco brown spot,0,1.000,True
+tobacco_brown_spot_Bing_0029.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0039.jpg,val,tobacco brown spot,0,1.000,True
+tobacco_brown_spot_Bing_0043.jpg,train,tobacco brown spot,tobacco_frogeye_leaf_spot_Bing_0024.jpg,train,tobacco frogeye leaf spot,0,1.000,False
+tobacco_brown_spot_Bing_0095.jpg,train,tobacco brown spot,tobacco_brown_spot_Bing_0122.jpg,test,tobacco brown spot,1,0.998,True
+tobacco_frogeye_leaf_spot_Bing_0037.jpg,train,tobacco frogeye leaf spot,tobacco_frogeye_leaf_spot_Bing_0000.jpg,test,tobacco frogeye leaf spot,1,0.996,True
+tobacco_frogeye_leaf_spot_Google_0032.jpg,train,tobacco frogeye leaf spot,tobacco_brown_spot_Google_0029.jpg,test,tobacco brown spot,0,1.000,False
+tobacco_mosaic_virus_19.jpg,train,tobacco mosaic virus,tomato_mosaic_virus_33.jpg,test,tomato mosaic virus,0,1.000,False
+tobacco_mosaic_virus_61.jpg,train,tobacco mosaic virus,tobacco_mosaic_virus_4.jpg,test,tobacco mosaic virus,2,0.907,True
+tomato_bacterial_leaf_spot_28.jpg,val,tomato bacterial leaf spot,tomato_septoria_leaf_spot_6.jpg,train,tomato septoria leaf spot,0,1.000,False
+tomato_bacterial_leaf_spot_google_0017.jpg,train,tomato bacterial leaf spot,tomato_septoria_leaf_spot_google_0113.jpg,train,tomato septoria leaf spot,0,1.000,False
+tomato_bacterial_leaf_spot_google_0066.jpg,val,tomato bacterial leaf spot,plum_bacterial_spot_Google_0057.jpg,test,plum bacterial spot,1,1.000,False
+tomato_bacterial_leaf_spot_google_0091.jpg,train,tomato bacterial leaf spot,tomato_septoria_leaf_spot_google_0204.jpg,train,tomato septoria leaf spot,0,1.000,False
+tomato_early_blight_193.jpg,train,tomato early blight,tomato_early_blight_47.jpg,val,tomato early blight,1,1.000,True
+tomato_early_blight_193.jpg,train,tomato early blight,tomato_early_blight_136.jpg,test,tomato early blight,6,0.927,True
+tomato_early_blight_210.jpg,train,tomato early blight,tomato_septoria_leaf_spot_243.jpg,test,tomato septoria leaf spot,4,0.987,False
+tomato_early_blight_28.jpg,val,tomato early blight,tomato_early_blight_173.jpg,test,tomato early blight,1,0.991,True
+tomato_early_blight_29.jpg,train,tomato early blight,tomato_septoria_leaf_spot_243.jpg,test,tomato septoria leaf spot,4,0.947,False
+tomato_early_blight_47.jpg,val,tomato early blight,tomato_early_blight_136.jpg,test,tomato early blight,5,0.924,True
+tomato_early_blight_google_0260.jpg,train,tomato early blight,tomato_septoria_leaf_spot_google_0205.jpg,test,tomato septoria leaf spot,0,1.000,False
+tomato_early_blight_google_0322.jpg,train,tomato early blight,tomato_septoria_leaf_spot_google_0001.jpg,train,tomato septoria leaf spot,0,1.000,False
+tomato_early_blight_google_0347.jpg,train,tomato early blight,tomato_early_blight_google_0059.jpg,test,tomato early blight,2,0.982,True
+tomato_early_blight_google_0347.jpg,train,tomato early blight,tomato_septoria_leaf_spot_google_0070.jpg,test,tomato septoria leaf spot,1,0.980,False
+tomato_late_blight_175.jpg,train,tomato late blight,tomato_leaf_mold_172.jpg,train,tomato leaf mold,2,0.962,False
+tomato_leaf_mold_137.jpg,train,tomato leaf mold,tomato_leaf_mold_217.jpg,train,tomato leaf mold,3,0.955,True
+tomato_leaf_mold_170.jpg,train,tomato leaf mold,tomato_leaf_mold_184.jpg,train,tomato leaf mold,6,0.951,True
+tomato_leaf_mold_195.jpg,train,tomato leaf mold,tomato_leaf_mold_google_0260.jpg,train,tomato leaf mold,0,0.996,True
+tomato_mosaic_virus_1.jpg,val,tomato mosaic virus,tomato_yellow_leaf_curl_virus_11.jpg,train,tomato yellow leaf curl virus,0,1.000,False
+tomato_mosaic_virus_13.jpg,train,tomato mosaic virus,tomato_yellow_leaf_curl_virus_4.jpg,test,tomato yellow leaf curl virus,0,1.000,False
+tomato_mosaic_virus_184.jpg,train,tomato mosaic virus,bean_mosaic_virus_30.jpg,test,bean mosaic virus,0,1.000,False
+tomato_mosaic_virus_2.jpg,train,tomato mosaic virus,tomato_yellow_leaf_curl_virus_1.jpg,train,tomato yellow leaf curl virus,0,1.000,False
+tomato_septoria_leaf_spot_1.jpg,val,tomato septoria leaf spot,eggplant_cercospora_leaf_spot_96.jpg,test,eggplant cercospora leaf spot,0,1.000,False
+tomato_septoria_leaf_spot_174.jpg,train,tomato septoria leaf spot,tomato_bacterial_leaf_spot_78.jpg,test,tomato bacterial leaf spot,0,0.990,False
+tomato_septoria_leaf_spot_google_0036.jpg,train,tomato septoria leaf spot,tomato_septoria_leaf_spot_google_0093.jpg,train,tomato septoria leaf spot,5,0.962,True
+tomato_septoria_leaf_spot_google_0050.jpg,train,tomato septoria leaf spot,tomato_early_blight_google_0291.jpg,test,tomato early blight,6,0.914,False
+tomato_septoria_leaf_spot_google_0052.jpg,train,tomato septoria leaf spot,tomato_bacterial_leaf_spot_google_0163.jpg,test,tomato bacterial leaf spot,0,1.000,False
+tomato_septoria_leaf_spot_google_0097.jpg,train,tomato septoria leaf spot,tomato_septoria_leaf_spot_google_0224.jpg,train,tomato septoria leaf spot,4,0.978,True
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg,val,wheat bacterial leaf streak (black chaff),wheat_septoria_blotch_blotch (23).jpg,train,wheat septoria blotch,0,1.000,False
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg,train,wheat bacterial leaf streak (black chaff),wheat_septoria_blotch_blotch (100).jpg,train,wheat septoria blotch,0,1.000,False
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg,train,wheat bacterial leaf streak (black chaff),wheat_septoria_blotch_blotch (22).jpg,test,wheat septoria blotch,0,1.000,False
+wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg,train,wheat bacterial leaf streak (black chaff),wheat_septoria_blotch_Google_0174.jpg,test,wheat septoria blotch,0,1.000,False
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (1).jpg,train,wheat bacterial leaf streak (black chaff),wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (26).jpg,train,wheat bacterial leaf streak (black chaff),1,1.000,True
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (27).jpg,val,wheat bacterial leaf streak (black chaff),wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (6).jpg,train,wheat bacterial leaf streak (black chaff),1,1.000,True
+wheat_head_scab_Baidu_0006.jpg,train,wheat head scab,wheat_head_scab_Baidu_0264.jpg,test,wheat head scab,4,0.970,True
+wheat_head_scab_Baidu_0030.jpg,train,wheat head scab,wheat_head_scab_Baidu_0321.jpg,train,wheat head scab,1,0.996,True
+wheat_head_scab_Baidu_0058.jpg,train,wheat head scab,wheat_head_scab_Baidu_0192.jpg,train,wheat head scab,0,0.990,True
+wheat_head_scab_Baidu_0058.jpg,train,wheat head scab,wheat_head_scab_Baidu_0215.jpg,train,wheat head scab,0,0.996,True
+wheat_head_scab_Baidu_0058.jpg,train,wheat head scab,wheat_head_scab_Baidu_0289.jpg,train,wheat head scab,0,0.990,True
+wheat_head_scab_Baidu_0058.jpg,train,wheat head scab,wheat_head_scab_Baidu_0322.jpg,train,wheat head scab,0,0.996,True
+wheat_head_scab_Baidu_0058.jpg,train,wheat head scab,wheat_head_scab_Baidu_0365.jpg,train,wheat head scab,1,0.961,True
+wheat_head_scab_Baidu_0085.jpg,train,wheat head scab,wheat_head_scab_Baidu_0298.jpg,val,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0091.jpg,train,wheat head scab,wheat_head_scab_Baidu_0094.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0092.jpg,train,wheat head scab,wheat_head_scab_Baidu_0095.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0131.jpg,train,wheat head scab,wheat_head_scab_Baidu_0364.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0176.jpg,train,wheat head scab,wheat_head_scab_Baidu_0369.jpg,val,wheat head scab,2,0.999,True
+wheat_head_scab_Baidu_0192.jpg,train,wheat head scab,wheat_head_scab_Baidu_0215.jpg,train,wheat head scab,0,0.995,True
+wheat_head_scab_Baidu_0192.jpg,train,wheat head scab,wheat_head_scab_Baidu_0289.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0192.jpg,train,wheat head scab,wheat_head_scab_Baidu_0322.jpg,train,wheat head scab,0,0.995,True
+wheat_head_scab_Baidu_0192.jpg,train,wheat head scab,wheat_head_scab_Baidu_0365.jpg,train,wheat head scab,1,0.969,True
+wheat_head_scab_Baidu_0194.jpg,train,wheat head scab,wheat_head_scab_Baidu_0296.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0197.jpg,train,wheat head scab,wheat_head_scab_Baidu_0303.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0202.jpg,train,wheat head scab,wheat_head_scab_Baidu_0496.jpg,train,wheat head scab,1,0.995,True
+wheat_head_scab_Baidu_0202.jpg,train,wheat head scab,wheat_head_scab_Baidu_0310.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0215.jpg,train,wheat head scab,wheat_head_scab_Baidu_0289.jpg,train,wheat head scab,0,0.995,True
+wheat_head_scab_Baidu_0215.jpg,train,wheat head scab,wheat_head_scab_Baidu_0322.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0215.jpg,train,wheat head scab,wheat_head_scab_Baidu_0365.jpg,train,wheat head scab,1,0.965,True
+wheat_head_scab_Baidu_0231.jpg,val,wheat head scab,wheat_head_scab_Baidu_0344.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0247.jpg,train,wheat head scab,wheat_head_scab_Baidu_0368.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0254.jpg,train,wheat head scab,wheat_head_scab_Baidu_0380.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0257.jpg,train,wheat head scab,wheat_head_scab_Baidu_0383.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0271.jpg,train,wheat head scab,wheat_head_scab_Baidu_0394.jpg,val,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0276.jpg,train,wheat head scab,wheat_head_scab_Baidu_0399.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0282.jpg,val,wheat head scab,wheat_head_scab_Baidu_0404.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0289.jpg,train,wheat head scab,wheat_head_scab_Baidu_0322.jpg,train,wheat head scab,0,0.995,True
+wheat_head_scab_Baidu_0289.jpg,train,wheat head scab,wheat_head_scab_Baidu_0365.jpg,train,wheat head scab,1,0.969,True
+wheat_head_scab_Baidu_0291.jpg,train,wheat head scab,wheat_head_scab_Baidu_0065.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0322.jpg,train,wheat head scab,wheat_head_scab_Baidu_0365.jpg,train,wheat head scab,1,0.965,True
+wheat_head_scab_Baidu_0403.jpg,train,wheat head scab,wheat_head_scab_Baidu_0281.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Baidu_0468.jpg,train,wheat head scab,wheat_head_scab_Baidu_0431.jpg,test,wheat head scab,2,0.969,True
+wheat_head_scab_Baidu_0496.jpg,train,wheat head scab,wheat_head_scab_Baidu_0310.jpg,test,wheat head scab,1,0.995,True
+wheat_head_scab_Bing_0001.jpg,train,wheat head scab,wheat_head_scab_Bing_0126.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0002.jpg,train,wheat head scab,wheat_head_scab_Bing_0100.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0002.jpg,train,wheat head scab,wheat_head_scab_Google_0105.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0004.jpg,val,wheat head scab,wheat_head_scab_Bing_0095.jpg,val,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0007.jpg,train,wheat head scab,wheat_head_scab_Google_0331.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0008.jpg,train,wheat head scab,wheat_head_scab_Bing_0202.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0008.jpg,train,wheat head scab,wheat_head_scab_Google_0259.jpg,val,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0009.jpg,train,wheat head scab,wheat_head_scab_Bing_0111.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0014.jpg,train,wheat head scab,wheat_head_scab_Bing_0206.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0036.jpg,train,wheat head scab,wheat_head_scab_Bing_0144.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0067.jpg,train,wheat head scab,wheat_head_scab_Bing_0132.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0100.jpg,train,wheat head scab,wheat_head_scab_Google_0105.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0109.jpg,train,wheat head scab,wheat_head_scab_Bing_0043.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0145.jpg,val,wheat head scab,wheat_head_scab_Google_0083.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0156.jpg,train,wheat head scab,wheat_head_scab_Bing_0023.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0175.jpg,train,wheat head scab,wheat_head_scab_Google_0196.jpg,train,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0201.jpg,train,wheat head scab,wheat_head_scab_Google_0033.jpg,train,wheat head scab,2,0.948,True
+wheat_head_scab_Bing_0202.jpg,train,wheat head scab,wheat_head_scab_Google_0259.jpg,val,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0214.jpg,train,wheat head scab,wheat_head_scab_Google_0309.jpg,test,wheat head scab,3,1.000,True
+wheat_head_scab_Bing_0229.jpg,train,wheat head scab,wheat_head_scab_Bing_0040.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Google_0129.jpg,train,wheat head scab,wheat_loose_smut_Google_0377.jpg,train,wheat loose smut,0,1.000,False
+wheat_head_scab_Google_0229.jpg,train,wheat head scab,wheat_head_scab_Bing_0219.jpg,test,wheat head scab,0,1.000,True
+wheat_leaf_rust_Baidu_0081.jpg,train,wheat leaf rust,wheat_leaf_rust_Baidu_0233.jpg,train,wheat leaf rust,2,0.984,True
+wheat_leaf_rust_Baidu_0112.jpg,train,wheat leaf rust,wheat_septoria_blotch_blotch (126).jpg,train,wheat septoria blotch,0,1.000,False
+wheat_leaf_rust_Bing_0001.jpg,train,wheat leaf rust,wheat_leaf_rust_Google_0000.jpg,val,wheat leaf rust,0,1.000,True
+wheat_leaf_rust_Bing_0009.jpg,train,wheat leaf rust,wheat_stripe_rust_Bing_0028.jpg,train,wheat stripe rust,0,1.000,False
+wheat_leaf_rust_Bing_0015.jpg,train,wheat leaf rust,wheat_leaf_rust_Google_0040.jpg,test,wheat leaf rust,0,1.000,True
+wheat_leaf_rust_Bing_0051.jpg,train,wheat leaf rust,wheat_leaf_rust_Google_0263.jpg,train,wheat leaf rust,0,1.000,True
+wheat_leaf_rust_Bing_0058.jpg,train,wheat leaf rust,wheat_leaf_rust_Google_0044.jpg,train,wheat leaf rust,0,1.000,True
+wheat_leaf_rust_Google_0066.jpg,train,wheat leaf rust,wheat_stripe_rust_Google_0147.jpg,train,wheat stripe rust,0,1.000,False
+wheat_leaf_rust_Google_0355.jpg,train,wheat leaf rust,wheat_stripe_rust_Bing_0247.jpg,val,wheat stripe rust,0,1.000,False
+wheat_loose_smut_Baidu_0042.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0127.jpg,train,wheat loose smut,1,0.998,True
+wheat_loose_smut_Bing_0000.jpg,val,wheat loose smut,wheat_loose_smut_Bing_0077.jpg,train,wheat loose smut,1,1.000,True
+wheat_loose_smut_Bing_0000.jpg,val,wheat loose smut,wheat_loose_smut_Bing_0197.jpg,train,wheat loose smut,1,1.000,True
+wheat_loose_smut_Bing_0000.jpg,val,wheat loose smut,wheat_loose_smut_Google_0007.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0001.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0141.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0001.jpg,train,wheat loose smut,wheat_loose_smut_Google_0040.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0006.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0323.jpg,train,wheat loose smut,1,0.999,True
+wheat_loose_smut_Bing_0011.jpg,val,wheat loose smut,wheat_loose_smut_Bing_0097.jpg,test,wheat loose smut,1,0.999,True
+wheat_loose_smut_Bing_0013.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0139.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0014.jpg,val,wheat loose smut,wheat_loose_smut_Google_0002.jpg,val,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0015.jpg,train,wheat loose smut,wheat_loose_smut_Google_0041.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0023.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0192.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0025.jpg,train,wheat loose smut,wheat_loose_smut_Google_0061.jpg,val,wheat loose smut,4,1.000,True
+wheat_loose_smut_Bing_0033.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0093.jpg,train,wheat loose smut,1,1.000,True
+wheat_loose_smut_Bing_0043.jpg,val,wheat loose smut,wheat_loose_smut_Bing_0169.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0047.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0126.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0054.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0078.jpg,train,wheat loose smut,4,0.946,True
+wheat_loose_smut_Bing_0077.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0197.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0077.jpg,train,wheat loose smut,wheat_loose_smut_Google_0007.jpg,train,wheat loose smut,1,1.000,True
+wheat_loose_smut_Bing_0079.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0100.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0091.jpg,train,wheat loose smut,wheat_loose_smut_Google_0132.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0104.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0129.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0104.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0008.jpg,test,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0111.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0145.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0121.jpg,train,wheat loose smut,wheat_loose_smut_Google_0062.jpg,train,wheat loose smut,1,0.982,True
+wheat_loose_smut_Bing_0129.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0008.jpg,test,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0141.jpg,train,wheat loose smut,wheat_loose_smut_Google_0040.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0197.jpg,train,wheat loose smut,wheat_loose_smut_Google_0007.jpg,train,wheat loose smut,1,1.000,True
+wheat_loose_smut_Bing_0200.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0228.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0200.jpg,train,wheat loose smut,wheat_loose_smut_Google_0081.jpg,test,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0224.jpg,train,wheat loose smut,wheat_loose_smut_Google_0206.jpg,train,wheat loose smut,0,0.998,True
+wheat_loose_smut_Bing_0224.jpg,train,wheat loose smut,wheat_loose_smut_Google_0065.jpg,test,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0228.jpg,train,wheat loose smut,wheat_loose_smut_Google_0081.jpg,test,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0236.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0268.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Bing_0321.jpg,train,wheat loose smut,wheat_loose_smut_Bing_0384.jpg,train,wheat loose smut,0,1.000,True
+wheat_loose_smut_Google_0206.jpg,train,wheat loose smut,wheat_loose_smut_Google_0065.jpg,test,wheat loose smut,0,0.998,True
+wheat_powdery_mildew_Baidu_0000.jpg,val,wheat powdery mildew,wheat_powdery_mildew_Baidu_0186.jpg,train,wheat powdery mildew,0,0.998,True
+wheat_powdery_mildew_Baidu_0022.jpg,val,wheat powdery mildew,wheat_powdery_mildew_Baidu_0178.jpg,train,wheat powdery mildew,1,1.000,True
+wheat_powdery_mildew_Baidu_0194.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Baidu_0049.jpg,test,wheat powdery mildew,1,0.943,True
+wheat_powdery_mildew_Bing_0011.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0083.jpg,train,wheat powdery mildew,2,1.000,True
+wheat_powdery_mildew_Bing_0021.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0096.jpg,val,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0059.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0163.jpg,test,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0066.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Google_0012.jpg,train,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0090.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Google_0163.jpg,train,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0106.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Google_0101.jpg,test,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0127.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Google_0016.jpg,train,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0127.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0023.jpg,test,wheat powdery mildew,0,1.000,True
+wheat_powdery_mildew_Bing_0136.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0172.jpg,val,wheat powdery mildew,1,1.000,True
+wheat_powdery_mildew_Google_0016.jpg,train,wheat powdery mildew,wheat_powdery_mildew_Bing_0023.jpg,test,wheat powdery mildew,0,1.000,True
+wheat_septoria_blotch_Bing_0017.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (70).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_Bing_0031.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (20).jpg,val,wheat septoria blotch,1,1.000,True
+wheat_septoria_blotch_Bing_0043.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (42).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_Bing_0043.jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (5).jpg,val,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_Bing_0047.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (77).jpg,train,wheat septoria blotch,2,1.000,True
+wheat_septoria_blotch_Google_0005.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (114).jpg,train,wheat septoria blotch,0,0.996,True
+wheat_septoria_blotch_Google_0005.jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (1).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_Google_0212.jpg,val,wheat septoria blotch,wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg,test,wheat bacterial leaf streak (black chaff),0,1.000,False
+wheat_septoria_blotch_Google_0272.jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (6).jpg,train,wheat septoria blotch,1,1.000,True
+wheat_septoria_blotch_Google_0338.jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (25).jpg,val,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (100).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (22).jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (105).jpg,val,wheat septoria blotch,wheat_septoria_blotch_Bing_0045.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (114).jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (1).jpg,train,wheat septoria blotch,0,0.996,True
+wheat_septoria_blotch_blotch (14).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (69).jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (16).jpg,val,wheat septoria blotch,wheat_septoria_blotch_blotch (66).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (18).jpg,val,wheat septoria blotch,wheat_septoria_blotch_blotch (41).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (30).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (96).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (32).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (68).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (33).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (79).jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (42).jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (5).jpg,val,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (55).jpg,val,wheat septoria blotch,wheat_septoria_blotch_blotch (73).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (56).jpg,train,wheat septoria blotch,wheat_septoria_blotch_google_septoria (21).jpg,train,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (56).jpg,train,wheat septoria blotch,wheat_septoria_blotch_Google_0309.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (62).jpg,train,wheat septoria blotch,wheat_septoria_blotch_blotch (8).jpg,train,wheat septoria blotch,2,0.999,True
+wheat_septoria_blotch_blotch (82).jpg,train,wheat septoria blotch,wheat_bacterial_leaf_streak_(black_chaff)_Bing_0004.jpg,test,wheat bacterial leaf streak (black chaff),0,0.999,False
+wheat_septoria_blotch_google_septoria (10).jpg,train,wheat septoria blotch,wheat_septoria_blotch_Google_0058.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_google_septoria (13).jpg,train,wheat septoria blotch,wheat_septoria_blotch_Google_0206.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_google_septoria (21).jpg,train,wheat septoria blotch,wheat_septoria_blotch_Google_0309.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_google_septoria (6).jpg,train,wheat septoria blotch,wheat_septoria_blotch_Google_0016.jpg,test,wheat septoria blotch,0,1.000,True
+wheat_stem_rust_Baidu_0252.jpg,train,wheat stem rust,wheat_stem_rust_Baidu_0127.jpg,test,wheat stem rust,4,0.922,True
+wheat_stem_rust_Bing_0001.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0111.jpg,train,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0007.jpg,val,wheat stem rust,wheat_stem_rust_Bing_0013.jpg,train,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0007.jpg,val,wheat stem rust,wheat_stem_rust_Google_0052.jpg,train,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0007.jpg,val,wheat stem rust,wheat_stem_rust_Bing_0206.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0013.jpg,train,wheat stem rust,wheat_stem_rust_Google_0052.jpg,train,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0013.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0206.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0027.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0274.jpg,train,wheat stem rust,1,1.000,True
+wheat_stem_rust_Bing_0046.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0104.jpg,train,wheat stem rust,0,0.999,True
+wheat_stem_rust_Bing_0048.jpg,val,wheat stem rust,wheat_stem_rust_Bing_0124.jpg,val,wheat stem rust,1,0.999,True
+wheat_stem_rust_Bing_0065.jpg,train,wheat stem rust,wheat_stem_rust_Google_0312.jpg,train,wheat stem rust,1,0.993,True
+wheat_stem_rust_Bing_0076.jpg,val,wheat stem rust,wheat_stem_rust_Bing_0197.jpg,train,wheat stem rust,0,0.999,True
+wheat_stem_rust_Bing_0076.jpg,val,wheat stem rust,wheat_stem_rust_Baidu_0003.jpg,test,wheat stem rust,1,0.999,True
+wheat_stem_rust_Bing_0078.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0185.jpg,train,wheat stem rust,1,1.000,True
+wheat_stem_rust_Bing_0078.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0002.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0136.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0016.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0139.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0169.jpg,train,wheat stem rust,1,0.999,True
+wheat_stem_rust_Bing_0167.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0247.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Bing_0173.jpg,train,wheat stem rust,wheat_stem_rust_Google_0071.jpg,test,wheat stem rust,2,0.986,True
+wheat_stem_rust_Bing_0185.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0002.jpg,test,wheat stem rust,1,1.000,True
+wheat_stem_rust_Bing_0197.jpg,train,wheat stem rust,wheat_stem_rust_Baidu_0003.jpg,test,wheat stem rust,1,0.999,True
+wheat_stem_rust_Google_0028.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0070.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Google_0035.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0040.jpg,test,wheat stem rust,0,1.000,True
+wheat_stem_rust_Google_0052.jpg,train,wheat stem rust,wheat_stem_rust_Bing_0206.jpg,test,wheat stem rust,0,1.000,True
+wheat_stripe_rust_Baidu_0027.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0466.jpg,train,wheat stripe rust,2,0.999,True
+wheat_stripe_rust_Baidu_0027.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0484.jpg,test,wheat stripe rust,2,0.999,True
+wheat_stripe_rust_Baidu_0129.jpg,train,wheat stripe rust,garlic_rust_98.jpg,test,garlic rust,0,1.000,False
+wheat_stripe_rust_Baidu_0165.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0359.jpg,train,wheat stripe rust,2,0.990,True
+wheat_stripe_rust_Baidu_0165.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0317.jpg,test,wheat stripe rust,2,0.987,True
+wheat_stripe_rust_Baidu_0196.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0106.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Baidu_0359.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0317.jpg,test,wheat stripe rust,0,0.991,True
+wheat_stripe_rust_Baidu_0456.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0120.jpg,test,wheat stripe rust,0,0.998,True
+wheat_stripe_rust_Baidu_0466.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0484.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Baidu_0468.jpg,train,wheat stripe rust,wheat_stripe_rust_Baidu_0487.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0001.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0082.jpg,val,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0006.jpg,train,wheat stripe rust,wheat_stripe_rust_Google_0029.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0029.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0081.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0031.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0173.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0037.jpg,val,wheat stripe rust,wheat_stripe_rust_Bing_0095.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0039.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0096.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0048.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0122.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0055.jpg,train,wheat stripe rust,wheat_stripe_rust_Bing_0137.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0063.jpg,val,wheat stripe rust,wheat_stripe_rust_Bing_0240.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0079.jpg,train,wheat stripe rust,wheat_stripe_rust_Google_0311.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0094.jpg,val,wheat stripe rust,wheat_stripe_rust_Google_0010.jpg,train,wheat stripe rust,3,0.960,True
+wheat_stripe_rust_Bing_0130.jpg,train,wheat stripe rust,wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (25).jpg,test,wheat bacterial leaf streak (black chaff),0,1.000,False
+wheat_stripe_rust_Bing_0145.jpg,train,wheat stripe rust,wheat_stripe_rust_Google_0009.jpg,train,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Bing_0263.jpg,train,wheat stripe rust,wheat_stripe_rust_Google_0223.jpg,test,wheat stripe rust,0,1.000,True
+wheat_stripe_rust_Google_0123.jpg,train,wheat stripe rust,wheat_leaf_rust_Google_0374.jpg,test,wheat leaf rust,0,1.000,False
+zucchini_bacterial_wilt_Bing_0163.jpg,val,zucchini bacterial wilt,cucumber_bacterial_wilt_google_0076.jpg,test,cucumber bacterial wilt,0,1.000,False
+zucchini_bacterial_wilt_Google_0008.jpg,train,zucchini bacterial wilt,zucchini_bacterial_wilt_Bing_0019.jpg,test,zucchini bacterial wilt,0,1.000,True
+zucchini_downy_mildew_Bing_0003.jpg,val,zucchini downy mildew,zucchini_downy_mildew_Bing_0105.jpg,train,zucchini downy mildew,2,0.950,True
+zucchini_downy_mildew_Bing_0007.jpg,train,zucchini downy mildew,zucchini_downy_mildew_Bing_0078.jpg,train,zucchini downy mildew,0,1.000,True
+zucchini_downy_mildew_Bing_0143.jpg,train,zucchini downy mildew,zucchini_downy_mildew_Bing_0210.jpg,train,zucchini downy mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0000.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0073.jpg,train,zucchini powdery mildew,2,0.998,True
+zucchini_powdery_mildew_Bing_0007.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Google_0187.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0015.jpg,val,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0036.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0037.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0002.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0053.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0096.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0058.jpg,train,zucchini powdery mildew,squash_powdery_mildew_google_0327.jpg,test,squash powdery mildew,0,1.000,False
+zucchini_powdery_mildew_Bing_0062.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0083.jpg,train,zucchini powdery mildew,1,1.000,True
+zucchini_powdery_mildew_Bing_0075.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0203.jpg,val,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0086.jpg,train,zucchini powdery mildew,squash_powdery_mildew_google_0079.jpg,test,squash powdery mildew,0,1.000,False
+zucchini_powdery_mildew_Bing_0087.jpg,train,zucchini powdery mildew,squash_powdery_mildew_google_0102.jpg,test,squash powdery mildew,0,1.000,False
+zucchini_powdery_mildew_Bing_0097.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0052.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0112.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0143.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0140.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0183.jpg,val,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0140.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0109.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0175.jpg,train,zucchini powdery mildew,squash_powdery_mildew_google_0006.jpg,test,squash powdery mildew,0,0.999,False
+zucchini_powdery_mildew_Bing_0176.jpg,train,zucchini powdery mildew,squash_powdery_mildew_17.jpg,test,squash powdery mildew,1,0.997,False
+zucchini_powdery_mildew_Bing_0183.jpg,val,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0109.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0230.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0357.jpg,train,zucchini powdery mildew,1,0.999,True
+zucchini_powdery_mildew_Bing_0230.jpg,train,zucchini powdery mildew,cucumber_powdery_mildew_google_0080.jpg,test,cucumber powdery mildew,1,0.999,False
+zucchini_powdery_mildew_Bing_0230.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0336.jpg,test,zucchini powdery mildew,1,0.999,True
+zucchini_powdery_mildew_Bing_0281.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0321.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0282.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0322.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0282.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0004.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0283.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0324.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0297.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0337.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0298.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0341.jpg,train,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0322.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0004.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0330.jpg,val,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0289.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Bing_0357.jpg,train,zucchini powdery mildew,cucumber_powdery_mildew_google_0080.jpg,test,cucumber powdery mildew,2,1.000,False
+zucchini_powdery_mildew_Bing_0357.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Bing_0336.jpg,test,zucchini powdery mildew,0,1.000,True
+zucchini_powdery_mildew_Google_0090.jpg,train,zucchini powdery mildew,zucchini_powdery_mildew_Google_0114.jpg,val,zucchini powdery mildew,0,1.000,True
+zucchini_yellow_mosaic_virus_116.jpg,train,zucchini yellow mosaic virus,zucchini_yellow_mosaic_virus_224.jpg,train,zucchini yellow mosaic virus,3,0.950,True
+apple_black_rot_18.jpg,test,apple black rot,apple_rust_96.jpg,test,apple rust,0,1.000,False
+banana_black_leaf_streak_Bing_0015.jpg,test,banana black leaf streak,banana_black_leaf_streak_banana black sigatoka (28).jpg,test,banana black leaf streak,0,1.000,True
+bell_pepper_bacterial_spot_Bing_0008.jpg,test,bell pepper bacterial spot,bell_pepper_bacterial_spot_Bing_0036.jpg,test,bell pepper bacterial spot,0,1.000,True
+bell_pepper_blossom_end_rot_Bing_0004.jpg,test,bell pepper blossom end rot,bell_pepper_blossom_end_rot_Bing_0074.jpg,test,bell pepper blossom end rot,0,1.000,True
+bell_pepper_frogeye_leaf_spot_Bing_0008.jpg,test,bell pepper frogeye leaf spot,soybean_frog_eye_leaf_spot_Bing_0003.jpg,test,soybean frog eye leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0000.jpg,test,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0002.jpg,test,broccoli ring spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0000.jpg,test,broccoli alternaria leaf spot,cauliflower_alternaria_leaf_spot_google_0002.jpg,test,cauliflower alternaria leaf spot,0,1.000,False
+broccoli_alternaria_leaf_spot_Bing_0021.jpg,test,broccoli alternaria leaf spot,broccoli_alternaria_leaf_spot_Bing_0045.jpg,test,broccoli alternaria leaf spot,0,0.999,True
+broccoli_alternaria_leaf_spot_Bing_0048.jpg,test,broccoli alternaria leaf spot,broccoli_ring_spot_Bing_0047.jpg,test,broccoli ring spot,0,1.000,False
+broccoli_ring_spot_Bing_0002.jpg,test,broccoli ring spot,cauliflower_alternaria_leaf_spot_google_0002.jpg,test,cauliflower alternaria leaf spot,0,1.000,False
+carrot_cercospora_leaf_blight_Bing_0009.jpg,test,carrot cercospora leaf blight,carrot_cercospora_leaf_blight_Bing_0055.jpg,test,carrot cercospora leaf blight,0,1.000,True
+coffee_berry_blotch_Bing_0006.jpg,test,coffee berry blotch,coffee_brown_eye_spot_Bing_0036.jpg,test,coffee brown eye spot,0,1.000,False
+coffee_berry_blotch_Bing_0037.jpg,test,coffee berry blotch,coffee_berry_blotch_Bing_0140.jpg,test,coffee berry blotch,1,1.000,True
+cucumber_bacterial_wilt_google_0020.jpg,test,cucumber bacterial wilt,zucchini_bacterial_wilt_Bing_0170.jpg,test,zucchini bacterial wilt,0,1.000,False
+cucumber_powdery_mildew_125.jpg,test,cucumber powdery mildew,cucumber_powdery_mildew_178.jpg,test,cucumber powdery mildew,0,1.000,True
+cucumber_powdery_mildew_google_0080.jpg,test,cucumber powdery mildew,zucchini_powdery_mildew_Bing_0336.jpg,test,zucchini powdery mildew,2,1.000,False
+eggplant_cercospora_leaf_spot_google_0030.jpg,test,eggplant cercospora leaf spot,tomato_bacterial_leaf_spot_google_0087.jpg,test,tomato bacterial leaf spot,0,1.000,False
+grape_leaf_spot_google_0046.jpg,test,grape leaf spot,tomato_early_blight_google_0163.jpg,test,tomato early blight,0,1.000,False
+soybean_frog_eye_leaf_spot_Bing_0004.jpg,test,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Bing_0155.jpg,test,soybean frog eye leaf spot,0,1.000,True
+soybean_frog_eye_leaf_spot_Bing_0103.jpg,test,soybean frog eye leaf spot,soybean_frog_eye_leaf_spot_Google_0128.jpg,test,soybean frog eye leaf spot,1,0.997,True
+soybean_mosaic_Bing_0036.jpg,test,soybean mosaic,soybean_mosaic_Bing_0231.jpg,test,soybean mosaic,0,1.000,True
+squash_powdery_mildew_google_0191.jpg,test,squash powdery mildew,zucchini_powdery_mildew_Google_0045.jpg,test,zucchini powdery mildew,1,1.000,False
+squash_powdery_mildew_google_0196.jpg,test,squash powdery mildew,zucchini_powdery_mildew_Google_0118.jpg,test,zucchini powdery mildew,0,1.000,False
+tobacco_blue_mold_Bing_0107.jpg,test,tobacco blue mold,tobacco_brown_spot_Bing_0159.jpg,test,tobacco brown spot,0,1.000,False
+tobacco_brown_spot_Bing_0003.jpg,test,tobacco brown spot,tobacco_brown_spot_Bing_0044.jpg,test,tobacco brown spot,0,1.000,True
+tomato_early_blight_google_0059.jpg,test,tomato early blight,tomato_septoria_leaf_spot_google_0070.jpg,test,tomato septoria leaf spot,1,1.000,False
+tomato_early_blight_google_0177.jpg,test,tomato early blight,tomato_septoria_leaf_spot_google_0081.jpg,test,tomato septoria leaf spot,0,1.000,False
+tomato_mosaic_virus_143.jpg,test,tomato mosaic virus,tomato_yellow_leaf_curl_virus_40.jpg,test,tomato yellow leaf curl virus,0,1.000,False
+tomato_mosaic_virus_16.jpg,test,tomato mosaic virus,tomato_yellow_leaf_curl_virus_62.jpg,test,tomato yellow leaf curl virus,1,1.000,False
+wheat_head_scab_Baidu_0101.jpg,test,wheat head scab,wheat_head_scab_Baidu_0185.jpg,test,wheat head scab,1,0.998,True
+wheat_head_scab_Baidu_0137.jpg,test,wheat head scab,wheat_head_scab_Baidu_0297.jpg,test,wheat head scab,0,1.000,True
+wheat_head_scab_Bing_0287.jpg,test,wheat head scab,wheat_head_scab_Bing_0319.jpg,test,wheat head scab,3,0.999,True
+wheat_loose_smut_Bing_0176.jpg,test,wheat loose smut,wheat_loose_smut_Bing_0203.jpg,test,wheat loose smut,0,1.000,True
+wheat_powdery_mildew_Bing_0016.jpg,test,wheat powdery mildew,wheat_powdery_mildew_Google_0051.jpg,test,wheat powdery mildew,1,0.990,True
+wheat_powdery_mildew_Bing_0214.jpg,test,wheat powdery mildew,wheat_powdery_mildew_Google_0263.jpg,test,wheat powdery mildew,1,1.000,True
+wheat_septoria_blotch_blotch (10).jpg,test,wheat septoria blotch,wheat_septoria_blotch_blotch (113).jpg,test,wheat septoria blotch,0,1.000,True
+wheat_septoria_blotch_blotch (12).jpg,test,wheat septoria blotch,wheat_septoria_blotch_blotch (87).jpg,test,wheat septoria blotch,0,1.000,True
+wheat_stripe_rust_Bing_0002.jpg,test,wheat stripe rust,wheat_stripe_rust_Google_0045.jpg,test,wheat stripe rust,0,1.000,True

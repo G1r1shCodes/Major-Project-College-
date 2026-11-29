@@ -1,0 +1,71 @@
+=== 1. STRUCTURE ===
+total files: 15552
+extensions: {'.json': 3, '.csv': 1, '.png': 7774, '.jpg': 7774}
+       4  .
+    1561  annotations\test
+    5367  annotations\train
+     846  annotations\val
+    1561  images\test
+    5367  images\train
+     846  images\val
+
+=== 2. METADATA / SPLIT / README FILES ===
+
+--- annotation_test.json (13964698 bytes)
+json type: dict keys: ['info', 'licenses', 'images', 'annotations', 'categories']
+
+--- annotation_train.json (47461502 bytes)
+json type: dict keys: ['info', 'licenses', 'images', 'annotations', 'categories']
+
+--- annotation_val.json (7943765 bytes)
+json type: dict keys: ['info', 'licenses', 'images', 'annotations', 'categories']
+
+--- Metadata.csv (1751988 bytes)
+rows: 7775
+header: ['\ufeffName', 'Index', 'Plant', 'Disease', 'Resolution', 'Label file', 'Mask ratio', 'URL', 'License', 'Split']
+['apple_black_rot_1.jpg', '0', 'Apple', 'apple black rot', '640x480', 'apple_black_rot_1.png', '0.040439453125', 'https://baijiahao.baidu.com/s?id=1592172448991454823&wfr=spider&for=pc', 'CC-BY-NC', 'Training']
+['apple_black_rot_11.jpg', '0', 'Apple', 'apple black rot', '1080x755', 'apple_black_rot_11.png', '0.0575496688741721', 'http://dy.163.com/v2/article/detail/EJ3OGOG60512L8KT.html', 'CC-BY-NC', 'Training']
+['apple_black_rot_12.jpg', '0', 'Apple', 'apple black rot', '1280x719', 'apple_black_rot_12.png', '0.0247913769123783', 'http://baijiahao.baidu.com/s?id=1620516093087182765&wfr=spider&for=pc', 'CC-BY-NC', 'Training']
+
+=== 3. IMAGE / MASK PAIRING ===
+{'mask': 7774, 'image': 7774}
+unique image stems: 7774 | mask stems: 7774 | paired: 7774
+images without mask (example): []
+masks without image (example): []
+stems appearing in >1 image path (possible split overlap): 0 []
+
+=== 4. MASK ENCODING (sample of 300) ===
+mask modes: {'L': 300}
+unique pixel values seen (value:count of masks): {0: 300, 115: 6, 43: 2, 107: 3, 53: 3, 48: 6, 32: 2, 12: 3, 60: 9, 58: 3, 46: 4, 93: 1, 108: 6, 113: 3, 27: 1, 55: 6, 39: 7, 78: 2, 56: 3, 4: 9, 96: 2, 17: 1, 97: 3, 106: 2, 87: 7, 110: 3, 10: 3, 83: 5, 65: 5, 100: 7, 111: 10, 84: 3, 67: 5, 99: 6, 28: 3, 63: 2, 104: 3, 49: 5, 61: 4, 98: 10, 34: 1, 72: 2, 29: 2, 86: 3, 89: 2, 3: 3, 68: 7, 50: 4, 13: 3, 94: 2, 90: 5, 6: 3, 103: 1, 114: 8, 45: 2, 101: 1, 112: 4, 109: 5, 1: 3, 59: 4, 30: 3, 36: 3, 7: 4, 37: 2, 75: 1, 40: 3, 25: 3, 22: 2, 85: 3, 81: 3, 21: 1, 77: 3, 92: 1, 41: 1, 52: 1, 44: 3, 16: 3, 82: 3, 51: 1, 31: 2, 79: 1, 88: 3, 8: 1, 105: 4, 15: 1, 76: 3, 102: 1, 14: 1, 2: 1, 70: 1, 38: 1, 64: 1, 95: 1, 47: 1}
+foreground fraction: mean 0.210 median 0.131 min 0.0017 max 0.993
+masks with ZERO foreground: 0 of 300
+image/mask size mismatches: 0 of 300
+
+=== 5. IMAGE SIZES (sample of 500) ===
+width  min/median/max: 116 640 4000
+height min/median/max: 87 502 5312
+
+=== 6. CLASS COUNTS ===
+If metadata has a disease/class column, compute counts from it; the folder-based guess below is only a fallback.
+[Metadata.csv] column 'Plant': 34 unique values; smallest 5: [('Maple', 58), ('Cauliflower', 53), ('Strawberry', 49), ('Basil', 41), ('Celery', 40)]; largest 3: [('Wheat', 1166), ('Tomato', 667), ('Soybean', 500)]
+   images/class: min 40 median 144 max 1166; classes with <20: 0, <50: 3
+[Metadata.csv] column 'Disease': 115 unique values; smallest 5: [('raspberry leaf spot', 11), ('peach anthracnose', 10), ('plum bacterial spot', 10), ('peach rust', 5), ('coffee black rot', 3)]; largest 3: [('citrus canker', 323), ('wheat head scab', 230), ('wheat stripe rust', 228)]
+   images/class: min 3 median 55 max 323; classes with <20: 16, <50: 51
+[Metadata.csv] column 'Label file': 7774 unique values; smallest 5: [('zucchini_yellow_mosaic_virus_google_0042.png', 1), ('zucchini_yellow_mosaic_virus_google_0067.png', 1), ('zucchini_yellow_mosaic_virus_google_0147.png', 1), ('zucchini_yellow_mosaic_virus_google_0200.png', 1), ('zucchini_yellow_mosaic_virus_google_0239.png', 1)]; largest 3: [('apple_black_rot_1.png', 1), ('apple_black_rot_11.png', 1), ('apple_black_rot_12.png', 1)]
+   images/class: min 1 median 1 max 1; classes with <20: 7774, <50: 7774
+[Metadata.csv] column 'Split': 3 unique values; smallest 5: [('Training', 5367), ('Test', 1561), ('Validation', 846)]; largest 3: [('Training', 5367), ('Test', 1561), ('Validation', 846)]
+
+=== 7. NEAR-DUPLICATES (dHash, hamming<=4) ===
+candidate near-duplicate pairs: 758
+pairs in DIFFERENT folders (potential split leakage): 362
+   images\test\apple_black_rot_144.jpg <-> images\train\apple_black_rot_6.jpg
+   images\test\apple_scab_66.jpg <-> images\train\apple_black_rot_1.jpg
+   images\test\banana_black_leaf_streak_banana black sigatoka (42).jpg <-> images\train\banana_black_leaf_streak_Bing_0029.jpg
+   images\test\wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg <-> images\val\wheat_septoria_blotch_Google_0212.jpg
+   images\test\banana_bunchy_top_Bing_0152.jpg <-> images\train\banana_bunchy_top_Bing_0189.jpg
+   images\test\banana_cigar_end_rot_Bing_0002.jpg <-> images\train\banana_cigar_end_rot_Google_0010.jpg
+   images\test\banana_cigar_end_rot_Bing_0014.jpg <-> images\train\banana_cigar_end_rot_Bing_0071.jpg
+   images\test\potato_late_blight_google_0048.jpg <-> images\train\potato_late_blight_3.jpg
+   images\test\bean_mosaic_virus_30.jpg <-> images\train\tomato_mosaic_virus_184.jpg
+   images\test\bean_rust_google_0130.jpg <-> images\train\bean_rust_google_0030.jpg
+note: coarse bucketing misses some pairs; treat as a lower bound.

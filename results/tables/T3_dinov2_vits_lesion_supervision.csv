@@ -1,0 +1,6 @@
+Arm,Runs,Val macro-F1,Test acc,Test acc SD,Test macro-F1,Test macro-F1 SD,Copy-free acc,Copy-free acc SD,Copy-free macro-F1,Copy-free macro-F1 SD,Top-5,Top-5 SD
+Whole image,3,76.1154,82.3725,0.6727,78.8004,0.6814,80.3121,0.6932,77.0826,0.9812,97.5563,0.3209
+"LSC reference (lesion head, loss weight 0)",3,75.7734,81.7319,0.1087,78.2640,0.1979,79.4043,0.0851,76.0450,0.2119,97.5326,0.0822
+LSC lesion loss,3,75.3940,81.1862,0.3582,77.9155,0.8143,79.0355,0.3440,75.9479,0.6653,97.6512,0.2847
+LSC lesion loss on random masks (control),3,75.5548,81.4235,0.0712,78.1687,0.3449,79.1773,0.0491,76.1577,0.3289,97.6750,0.1644
+"True lesion mask as 4th channel (oracle, test needs the mask)",3,77.0238,83.6062,0.8956,79.4598,0.8624,81.5035,1.0225,77.7190,1.1884,97.5089,0.2135

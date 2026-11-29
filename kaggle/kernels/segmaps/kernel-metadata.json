@@ -1,0 +1,13 @@
+{
+  "id": "girishcodes/plantseg-segmaps-zip",
+  "title": "plantseg-segmaps-zip",
+  "code_file": "run_segmaps_zip.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["girishcodes/plantseg-segmenter"]
+}

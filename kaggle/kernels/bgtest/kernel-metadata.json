@@ -1,0 +1,13 @@
+{
+  "id": "girishcodes/plantseg-background-test",
+  "title": "plantseg-background-test",
+  "code_file": "run_bgtest.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["girishcodes/plantseg", "girishcodes/plantseg-lesion-scripts"],
+  "kernel_sources": ["girishcodes/plantseg-baseline-image", "girishcodes/plantseg-lsc-ablations"],
+  "competition_sources": []
+}
