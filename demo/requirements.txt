@@ -1,0 +1,9 @@
+# Streamlit Community Cloud (CPU only): CPU builds of PyTorch keep the install small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+timm==1.0.31
+streamlit==1.68.0
+numpy
+pandas
+Pillow

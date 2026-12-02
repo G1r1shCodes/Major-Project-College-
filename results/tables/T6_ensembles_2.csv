@@ -9,3 +9,7 @@ DINOv2 ViT-B,image_vit_base_patch14_dinov2.lvd142m_s0_b280_lr1e-4
 DINOv2 ViT-B,image_vit_base_patch14_dinov2.lvd142m_s0_b280_lr2e-4
 DINOv2 ViT-L,image_vit_large_patch14_dinov2.lvd142m_s0_l224
 DINOv2 ViT-L,image_vit_large_patch14_dinov2.lvd142m_s1_l224
+DINOv2 ViT-B,image_vit_base_patch14_dinov2.lvd142m_s0_b280_final_trainval
+DINOv2 ViT-B,image_vit_base_patch14_dinov2.lvd142m_s1_b280_final_trainval
+DINOv2 ViT-L,image_vit_large_patch14_dinov2.lvd142m_s0_l224_final_trainval
+DINOv2 ViT-L,image_vit_large_patch14_dinov2.lvd142m_s1_l224_final_trainval

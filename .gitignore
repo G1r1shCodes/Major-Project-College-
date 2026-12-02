@@ -19,3 +19,8 @@ Thumbs.db
 kaggle.json
 access_token*
 *.env
+
+# demo: virtual env stays local; the demo weights ARE committed
+demo/.venv/
+!demo/models/*.pt
+!demo/models/cloud/*.pt

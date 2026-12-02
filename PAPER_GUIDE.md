@@ -13,8 +13,8 @@ classification on PlantSeg (94 classes). It does for an ImageNet CNN (EfficientN
 mask content. It does not for self-supervised ViTs (DINOv2, PlantCLEF-pretrained DINOv2), whose
 features already encode most of the lesion map (linear probes). We also show that PlantSeg's test set
 contains near-duplicates of training images (16.4% of test images, a lower bound) and same-photo label
-conflicts, release a copy-free test subset, and report a strong 94-class baseline (87.76% full /
-86.38% copy-free with an ensemble of plant-pretrained and generic DINOv2 ViTs).
+conflicts, release a copy-free test subset, and report a strong 94-class baseline (88.75% full /
+87.40% copy-free with an ensemble of plant-pretrained and generic DINOv2 ViTs).
 
 Suggested titles:
 - "When do lesion masks help? Training-only lesion supervision for in-the-wild plant disease classification"
@@ -56,7 +56,9 @@ near-duplicate in train/val. Mean ± SD over seeds. p = paired t-test over seeds
 | ViT-S oracle mask channel vs whole image | +1.23 (3/3, p = 0.016); copy-free +1.19 (p = 0.043) | T3 |
 | PlantCLEF ViT-B lesion loss vs base (seed 0) | -0.71; copy-free -0.42 | T5 |
 | Backbones (test / copy-free) | B0 76.80 / 74.03; ViT-S 82.37 / 80.31; ViT-B 85.41 / 83.66 (1 seed); PlantCLEF ViT-B 86.38 / 84.68; ViT-L 85.73 / 84.04 | T4 |
-| Ensemble (10 ViTs, 3 families, equal weights declared in advance) | 87.76 test, 86.38 copy-free, macro-F1 85.34, top-5 98.79 | T6 |
+| Final ensemble (14 ViTs incl. 4 train+val refits, 3 families, equal weights declared in advance) | 88.75 test, 87.40 copy-free, macro-F1 86.29 (copy-free 84.98), top-5 98.79 | T6 |
+| Without the refits (10 train-only ViTs) | 87.76 test, 86.38 copy-free | lab notebook |
+| Refits alone (train+val, last epoch) | ViT-L 87.54 / 86.98 test (copy-free 86.13 / 85.62); ViT-B 86.05 / 86.83 | T6 |
 | Mask budget (laptop, B0): 0% / 10% / 25% / 50% / 100% masks | 77.26 / 75.59 / 77.70 / 76.84 / 77.96 (copy-free 74.60 / 72.65 / 74.89 / 73.90 / 75.21) | T7 |
 
 Numbers from the lab notebook (not regenerated here):
@@ -154,8 +156,10 @@ Numbers from the lab notebook (not regenerated here):
 - cross-dataset test on PlantDoc; lesion segmenter for Experiment C
 - error analysis of the best ensemble; second near-duplicate audit; label conflicts inside the training pool
 
-## 10. Still pending
+## 10. Status
 
-The final ensemble adds 8 train+val refits (4 PlantCLEF ViT-B, 2 DINOv2 ViT-B, 2 DINOv2 ViT-L) that
-were training on Kaggle on 2026-11-29. When they finish, T6, Figure F2, the README table and section 3
-are updated in one commit; expect about 88% full / 87% copy-free.
+Final as of 2026-12-02. The 4 PlantCLEF ViT-B refits were never run (GPU quota), so that family
+uses its 6 train-only models. A 392-px PlantCLEF ViT-B screen (2 seeds) reached validation macro-F1
+81.12 against a pre-declared bar of 81.36 and was not adopted (test 86.55 / copy-free 84.94, slightly
+above the 280-px runs; report it as a negative result of the declared rule). 90% accuracy was not
+reached; in-the-wild 94-class results near 89% compare well with PlantWild/PlantDoc (docs/related_work.md).

@@ -18,11 +18,16 @@ All numbers are top-1 accuracy on the PlantSeg **94-class** test set (1,405 imag
 | Same loss on random masks (control) | +0.23 (p = 0.23) | +0.48 (p = 0.12) | T2 |
 | Lesion loss on DINOv2 ViT-S (3 seeds) / PlantCLEF ViT-B (1 seed) | -0.55 / -0.71 | -0.37 / -0.42 | [T3](results/tables/T3_dinov2_vits_lesion_supervision.md), [T5](results/tables/T5_plantclef_vitb_changes.md) |
 | Best single model: PlantCLEF2024 DINOv2 ViT-B/14, 3 seeds | 86.38 ± 0.34 | 84.68 ± 0.53 | [T4](results/tables/T4_backbones.md) |
-| Best ensemble so far: 10 ViTs, 3 families, equal weights fixed in advance | **87.76** | **86.38** | [T6](results/tables/T6_ensembles.md) |
+| Best single model overall: DINOv2 ViT-L/14 refit on train+val (2 seeds) | 87.54 / 86.98 | 86.13 / 85.62 | [T6](results/tables/T6_ensembles.md) |
+| **Final ensemble: 14 ViTs, 3 families, equal weights fixed in advance** | **88.75** | **87.40** | [T6](results/tables/T6_ensembles.md) |
 | Test images with a near-duplicate in train/val (second audit) | 230 of 1,405 (16.4%) | – | [T1](results/tables/T1_dataset_and_audits.md) |
 
-Status (2026-11-29): the final ensemble adds 8 train+val refits that are still training on Kaggle;
-T6 and this table will be updated when they finish. Everything else is final.
+Status (2026-12-02): final. The ensemble includes 4 train+val refits (2 DINOv2 ViT-B, 2 ViT-L); the
+4 PlantCLEF ViT-B refits were never run, so that family uses its 6 train-only models. Training the
+PlantCLEF ViT-B at 392 px instead of 280 px did not pass its validation rule (see PAPER_GUIDE section 10).
+
+**Live demo:** [`demo/`](demo/) is a Streamlit app (sample photos or upload; disease name plus a lesion
+highlight). See [`demo/README.md`](demo/README.md) for running it locally or on Streamlit Community Cloud.
 
 ![Lesion supervision effect](results/figures/F1_lesion_supervision_effect.png)
 
@@ -33,10 +38,11 @@ T6 and this table will be updated when they finish. Everything else is final.
 | Path | What it holds |
 |---|---|
 | `PAPER_GUIDE.md` | Everything the paper needs: claims, numbers, protocol, outline, limitations, related work |
-| `results/tables/` | Paper-ready tables (Markdown + CSV), generated from the raw results; `all_runs.csv` lists all 131 runs |
+| `results/tables/` | Paper-ready tables (Markdown + CSV), generated from the raw results; `all_runs.csv` lists all runs |
 | `results/figures/` | Paper-ready figures (PNG 300 dpi + PDF) |
 | `results/runs/<source>/<run>/` | `results.json` (settings, validation/test metrics, training time) and `log.csv` (per-epoch curves) of every run |
 | `results/predictions/` | Every run's test predictions (`test_predictions.npz`) and the ensemble members' test probabilities |
+| `demo/` | Streamlit demo app (cloud model weights included, about 210 MB) |
 | `results/eval_summaries/` | Test-resolution and test-time-view evaluations |
 | `docs/lab_notebook.md` | The full research log: every experiment, decision rule and result, in order |
 | `docs/related_work.md` | Related work and published accuracies, with DOIs |

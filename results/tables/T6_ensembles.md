@@ -7,10 +7,10 @@ Probability averaging; equal weight per family, equal weight per model inside a 
 | Ensemble | Models | Test acc | Test macro-F1 | Top-5 | Copy-free acc | Copy-free macro-F1 |
 |---|---|---|---|---|---|---|
 | PC24 ViT-B family | 6 | 87.05 | 84.12 | 98.65 | 85.36 | 82.05 |
-| DINOv2 ViT-B family | 2 | 86.48 | 83.47 | 98.58 | 84.94 | 82.00 |
-| DINOv2 ViT-L family | 2 | 86.90 | 84.25 | 98.15 | 85.45 | 82.74 |
-| FINAL: equal weight per family | 10 | 87.76 | 85.34 | 98.79 | 86.38 | 83.98 |
-| secondary: equal weight per model | 10 | 87.62 | 84.78 | 98.86 | 86.13 | 83.18 |
+| DINOv2 ViT-B family | 4 | 87.12 | 84.55 | 98.86 | 85.79 | 83.42 |
+| DINOv2 ViT-L family | 4 | 88.11 | 85.72 | 98.58 | 86.64 | 84.27 |
+| FINAL: equal weight per family | 14 | 88.75 | 86.29 | 98.79 | 87.40 | 84.98 |
+| secondary: equal weight per model | 14 | 88.61 | 86.03 | 98.72 | 87.23 | 84.56 |
 
 ## Members
 
@@ -26,3 +26,7 @@ Probability averaging; equal weight per family, equal weight per model inside a 
 | DINOv2 ViT-B | image_vit_base_patch14_dinov2.lvd142m_s0_b280_lr2e-4 |
 | DINOv2 ViT-L | image_vit_large_patch14_dinov2.lvd142m_s0_l224 |
 | DINOv2 ViT-L | image_vit_large_patch14_dinov2.lvd142m_s1_l224 |
+| DINOv2 ViT-B | image_vit_base_patch14_dinov2.lvd142m_s0_b280_final_trainval |
+| DINOv2 ViT-B | image_vit_base_patch14_dinov2.lvd142m_s1_b280_final_trainval |
+| DINOv2 ViT-L | image_vit_large_patch14_dinov2.lvd142m_s0_l224_final_trainval |
+| DINOv2 ViT-L | image_vit_large_patch14_dinov2.lvd142m_s1_l224_final_trainval |

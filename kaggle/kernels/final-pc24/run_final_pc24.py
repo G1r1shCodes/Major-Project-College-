@@ -18,7 +18,9 @@ URL = ("https://zenodo.org/records/10848263/files/"
 MD5 = "42bc1bf3725ebe0bc93a2167c6b3deda"
 tmp = Path("/tmp/pc24")                     # not /kaggle/working: keep 2.3 GB out of the saved output
 tmp.mkdir(parents=True, exist_ok=True)
-tar_path, ckpt = tmp / "pc24.tar", tmp / "pc24_then_all_model_best.pth.tar"
+# short paths: run_jobs.py names each job's log file after its arguments (Linux limit 255 characters;
+# the first push of this kernel failed on that with the long checkpoint and conflict-list paths)
+tar_path, ckpt = tmp / "pc24.tar", Path("/tmp/ck.pth")
 t0, h = time.time(), hashlib.md5()
 with urllib.request.urlopen(URL, timeout=120) as r, open(tar_path, "wb") as f:
     while chunk := r.read(1 << 22):
@@ -35,9 +37,10 @@ with tarfile.open(tar_path) as t:
         shutil.copyfileobj(src, dst)
 tar_path.unlink()
 
-conflicts = scripts / "train_conflicts.csv"
-if not conflicts.exists():
+if not (scripts / "train_conflicts.csv").exists():
     raise SystemExit("train_conflicts.csv missing from the scripts dataset (needs the 2026-11-29 05:20 version)")
+conflicts = Path("/tmp/tc.csv")
+shutil.copy(scripts / "train_conflicts.csv", conflicts)
 P = f"--mode image --arch vit_base_patch14_reg4_dinov2.lvd142m --init-ckpt {ckpt}"
 C = "--batch 32 --drop-path 0.1 --backbone-lr-mult 0.1 --img-size 280 --lr 2e-4"
 D = f"--trainval --drop-stems {conflicts}"

@@ -1,0 +1,81 @@
+{
+ "note": "Best model: final-ensemble rule of 2026-11-29 05:10 (equal weight per family, then per run). Paths are relative to the project root; the weights stay where the Kaggle outputs were downloaded.",
+ "test_accuracy": {
+  "full": 0.8776,
+  "copy_free": 0.8638,
+  "top5_full": 0.9879,
+  "n_full": 1405,
+  "n_copy_free": 1175
+ },
+ "families": [
+  {
+   "name": "PlantCLEF2024 ViT-B",
+   "size": 322,
+   "runs": [
+    {
+     "run": "kaggle/round2-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s0_pc24_lcrop",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/round2-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s0_pc24_llrd",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/pc24-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s0_pc24_lr2e-4",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/round2-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s0_pc24_ls01",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/round2-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s1_pc24_lr2e-4",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/round2-output/runs/image_vit_base_patch14_reg4_dinov2.lvd142m_s2_pc24_lr2e-4",
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    }
+   ]
+  },
+  {
+   "name": "DINOv2 ViT-B",
+   "size": 322,
+   "runs": [
+    {
+     "run": "kaggle/dinov2-improve-output/runs/image_vit_base_patch14_dinov2.lvd142m_s0_b280_lr1e-4",
+     "arch": "vit_base_patch14_dinov2.lvd142m",
+     "train_size": 280
+    },
+    {
+     "run": "kaggle/dinov2-improve-output/runs/image_vit_base_patch14_dinov2.lvd142m_s0_b280_lr2e-4",
+     "arch": "vit_base_patch14_dinov2.lvd142m",
+     "train_size": 280
+    }
+   ]
+  },
+  {
+   "name": "DINOv2 ViT-L",
+   "size": 224,
+   "runs": [
+    {
+     "run": "kaggle/vitl-output/runs/image_vit_large_patch14_dinov2.lvd142m_s0_l224",
+     "arch": "vit_large_patch14_dinov2.lvd142m",
+     "train_size": 224
+    },
+    {
+     "run": "kaggle/vitl-output/runs/image_vit_large_patch14_dinov2.lvd142m_s1_l224",
+     "arch": "vit_large_patch14_dinov2.lvd142m",
+     "train_size": 224
+    }
+   ]
+  }
+ ],
+ "description": "an ensemble of 10 vision transformers (DINOv2 and PlantCLEF 2024 backbones)"
+}

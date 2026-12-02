@@ -1,0 +1,27 @@
+{
+ "note": "Streamlit Cloud model: PlantCLEF2024 ViT-B/14 reg4 fine-tuned on PlantSeg (run image_vit_base_patch14_reg4_dinov2.lvd142m_s2_pc24_lr2e-4, the PC24 run with the best validation macro-F1, 82.45), fp16, split in two files for GitHub's 100 MB limit.",
+ "description": "one PlantCLEF 2024 vision transformer (ViT-B)",
+ "test_accuracy": {
+  "full": 0.8626,
+  "copy_free": 0.8468,
+  "top5_full": 0.9836,
+  "n_full": 1405,
+  "n_copy_free": 1175
+ },
+ "families": [
+  {
+   "name": "PlantCLEF2024 ViT-B",
+   "size": 322,
+   "runs": [
+    {
+     "parts": [
+      "models/cloud/pc24_vitb_part1.pt",
+      "models/cloud/pc24_vitb_part2.pt"
+     ],
+     "arch": "vit_base_patch14_reg4_dinov2.lvd142m",
+     "train_size": 280
+    }
+   ]
+  }
+ ]
+}
